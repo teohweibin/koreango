@@ -7,9 +7,9 @@ on:
 jobs:
     test:
         timeout-minutes: 60
-        # Playwright's current browser bundle expects Ubuntu 24.04 system libraries.
-        # `ubuntu-latest` moved to 26.04, where those packages no longer exist.
-        runs-on: ubuntu-24.04
+        # The locked Playwright browser bundle requires legacy packages removed
+        # from Ubuntu 24.04 and 26.04. Keep this CI runner on the supported LTS.
+        runs-on: ubuntu-22.04
         steps:
             - uses: actions/checkout@v4
             - uses: actions/setup-node@v4
