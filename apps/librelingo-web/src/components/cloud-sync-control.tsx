@@ -45,16 +45,6 @@ export default function CloudSyncControl() {
         if (!isSignUp) setTimeout(close, 700)
     }
 
-    const handleGoogleAuth = async () => {
-        const supabase = getSupabaseBrowserClient()
-        if (!supabase) return
-        const { error } = await supabase.auth.signInWithOAuth({
-            provider: 'google',
-            options: { redirectTo: window.location.origin },
-        })
-        if (error) setMessage(error.message)
-    }
-
     let emailSubmitLabel = 'Sign in'
     if (isSignUp) emailSubmitLabel = 'Create account'
     if (isSubmitting) emailSubmitLabel = 'Please wait…'
@@ -141,14 +131,6 @@ export default function CloudSyncControl() {
                                     across devices.
                                 </p>
                             </div>
-                            <Button
-                                type="button"
-                                variant="outline"
-                                className="w-full"
-                                onClick={() => void handleGoogleAuth()}
-                            >
-                                Continue with Google
-                            </Button>
                             <input
                                 required
                                 type="email"

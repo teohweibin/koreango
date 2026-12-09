@@ -21,9 +21,7 @@ In the Supabase SQL Editor, run
 It creates the `learning_state` table and row-level security policies, so a
 learner can only access rows owned by their own account.
 
-## Auth providers
+## Auth provider
 
-In Supabase Authentication, enable Email and Google. For Google, add the
-Supabase callback URL shown in that provider's configuration to your Google
-Cloud OAuth client, then add the deployed app URL to Supabase Authentication →
-URL Configuration → Redirect URLs.
+In Supabase Authentication → Providers, enable Email. This app intentionally
+uses Email + password only; Google and Phone providers are not required.
