@@ -230,7 +230,7 @@ export default function KoreanCoursePath({
                 <div className="relative mx-auto max-w-xl space-y-8 before:absolute before:left-1/2 before:top-12 before:h-[calc(100%-6rem)] before:w-2 before:-translate-x-1/2 before:rounded-full before:bg-emerald-100">
                     {modules.map((module, moduleIndex) => (
                         <div key={module.title} className="relative">
-                            <div className="mb-5 rounded-2xl border-2 border-sky-200 border-b-4 bg-sky-50 px-4 py-3 text-center">
+                            <div className="mb-5 rounded-2xl border-2 border-sky-200 border-b-4 bg-sky-50 px-4 py-3 text-center dark:border-[#268bd2] dark:bg-[#073642]">
                                 <p className="text-xs font-extrabold uppercase tracking-[0.12em] text-sky-600">
                                     Unit {moduleIndex + 1}
                                 </p>
@@ -294,9 +294,9 @@ export default function KoreanCoursePath({
             </section>
 
             {isKorean ? (
-                <section className="mt-10 rounded-3xl border-2 border-violet-200 bg-violet-50 p-5 sm:p-6">
+                <section className="mt-10 rounded-3xl border-2 border-violet-200 bg-violet-50 p-5 dark:border-[#6c71c4] dark:bg-[#073642] sm:p-6">
                     <div className="mb-4 flex items-center gap-3">
-                        <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-violet-200 text-xl">
+                        <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-violet-200 text-xl dark:bg-[#6c71c4]">
                             ⚡
                         </span>
                         <div>
@@ -313,7 +313,7 @@ export default function KoreanCoursePath({
                             <Link
                                 key={href}
                                 href={`${courseHref}/skills/${href}`}
-                                className="rounded-xl border-2 border-violet-100 border-b-4 bg-white px-3 py-2.5 text-sm font-extrabold text-slate-700 transition hover:border-violet-300 hover:text-violet-700"
+                                className="rounded-xl border-2 border-violet-100 border-b-4 bg-white px-3 py-2.5 text-sm font-extrabold text-slate-700 transition hover:border-violet-300 hover:text-violet-700 dark:border-[#586e75] dark:bg-[#002b36] dark:text-[#93a1a1]"
                             >
                                 <span className="mr-1.5">{icon}</span>
                                 {label}

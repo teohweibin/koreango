@@ -176,6 +176,12 @@
         background-color: #073642;
     }
 
+    .dark .bg-sky-50,
+    .dark .bg-violet-50,
+    .dark .bg-amber-50 {
+        background-color: #073642;
+    }
+
     .dark .border-slate-200,
     .dark .border {
         border-color: #586e75;
@@ -199,12 +205,21 @@
         color: #839496;
     }
 
+    .dark .text-slate-400 {
+        color: #93a1a1;
+    }
+
     .dark .bg-emerald-100 {
         background-color: #073642;
     }
 
     .dark .text-emerald-800,
     .dark .text-emerald-700 {
+        color: #2aa198;
+    }
+
+    .dark .text-emerald-600,
+    .dark .text-violet-600 {
         color: #2aa198;
     }
 
