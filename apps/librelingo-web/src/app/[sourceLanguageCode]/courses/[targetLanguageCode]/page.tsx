@@ -84,15 +84,15 @@ export default async function CourseHomePage({ params }: Props) {
     const detail = await getCourseDetail(courseId)
     const baseCourseUrl = `/${params.sourceLanguageCode}/courses/${params.targetLanguageCode}`
 
-    if (detail.languageCode === 'ko') {
-        return (
-            <KoreanCoursePath
-                courseId={courseId}
-                courseHref={baseCourseUrl}
-                modules={detail.modules}
-            />
-        )
-    }
+    return (
+        <KoreanCoursePath
+            courseId={courseId}
+            courseHref={baseCourseUrl}
+            languageCode={detail.languageCode}
+            languageName={detail.targetLanguage.name}
+            modules={detail.modules}
+        />
+    )
 
     return (
         <main className="mx-auto max-w-4xl space-y-8 px-4 py-8">
