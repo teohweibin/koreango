@@ -43,7 +43,8 @@ export default function KoreanCoursePath({
     languageName,
     modules,
 }: Props) {
-    const { isLoading: isCloudSyncLoading } = useContext(CloudSyncContext)
+    const { isLoading: isCloudSyncLoading, revision: cloudRevision } =
+        useContext(CloudSyncContext)
     const skills = useMemo(
         () => modules.flatMap((module) => module.skills),
         [modules]
@@ -65,7 +66,7 @@ export default function KoreanCoursePath({
         } catch {
             setCompletedSkills({})
         }
-    }, [courseId, isCloudSyncLoading])
+    }, [cloudRevision, courseId, isCloudSyncLoading])
 
     const completedCount = skills.filter(
         (skill) => completedSkills[skill.practiceHref]

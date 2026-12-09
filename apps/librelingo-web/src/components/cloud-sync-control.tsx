@@ -7,8 +7,9 @@ import { CloudSyncContext } from '@/components/cloud-sync-provider'
 import { getSupabaseBrowserClient } from '@/lib/supabase-browser'
 
 export default function CloudSyncControl() {
-    const { configured, isLoading, signOut, syncNow, user } =
+    const { configured, isLoading, signOut, syncError, syncNow, user } =
         useContext(CloudSyncContext)
+    const [isSyncing, setIsSyncing] = useState(false)
     const [isOpen, setIsOpen] = useState(false)
     const [isSignUp, setIsSignUp] = useState(false)
     const [email, setEmail] = useState('')
@@ -17,6 +18,15 @@ export default function CloudSyncControl() {
     const [isSubmitting, setIsSubmitting] = useState(false)
 
     if (!configured || isLoading) return <></>
+
+    const handleSyncNow = async () => {
+        setIsSyncing(true)
+        try {
+            await syncNow()
+        } finally {
+            setIsSyncing(false)
+        }
+    }
 
     const close = () => {
         setIsOpen(false)
@@ -55,11 +65,15 @@ export default function CloudSyncControl() {
                 <button
                     type="button"
                     onClick={() => setIsOpen(true)}
-                    className="flex items-center gap-2 rounded-full border-2 border-emerald-200 bg-white px-3 py-2 text-xs font-extrabold text-emerald-800 shadow-sm dark:border-[#2aa198] dark:bg-[#073642] dark:text-[#2aa198]"
+                    className={
+                        syncError
+                            ? 'flex items-center gap-2 rounded-full border-2 border-red-300 bg-white px-3 py-2 text-xs font-extrabold text-red-700 shadow-sm dark:border-[#dc322f] dark:bg-[#073642] dark:text-[#dc322f]'
+                            : 'flex items-center gap-2 rounded-full border-2 border-emerald-200 bg-white px-3 py-2 text-xs font-extrabold text-emerald-800 shadow-sm dark:border-[#2aa198] dark:bg-[#073642] dark:text-[#2aa198]'
+                    }
                     aria-label="Open cloud sync account menu"
                 >
                     <Cloud className="h-4 w-4" />
-                    Synced
+                    {syncError ? 'Sync error' : 'Synced'}
                 </button>
             ) : (
                 <button
@@ -92,15 +106,27 @@ export default function CloudSyncControl() {
                                 course progress and essay drafts sync across
                                 devices.
                             </p>
+                            {syncError ? (
+                                <p className="text-xs font-semibold text-red-700 dark:text-[#dc322f]">
+                                    Last sync failed: {syncError}
+                                </p>
+                            ) : undefined}
                             <div className="flex gap-2">
                                 <Button
                                     type="button"
                                     size="sm"
-                                    onClick={() => void syncNow()}
+                                    disabled={isSyncing}
+                                    onClick={() => void handleSyncNow()}
                                     className="bg-[#58cc02] text-white hover:bg-[#76d22f]"
                                 >
-                                    <RefreshCw className="mr-1 h-3.5 w-3.5" />
-                                    Sync now
+                                    <RefreshCw
+                                        className={
+                                            isSyncing
+                                                ? 'mr-1 h-3.5 w-3.5 animate-spin'
+                                                : 'mr-1 h-3.5 w-3.5'
+                                        }
+                                    />
+                                    {isSyncing ? 'Syncing…' : 'Sync now'}
                                 </Button>
                                 <Button
                                     type="button"
