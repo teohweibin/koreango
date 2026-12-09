@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useContext, useEffect, useState } from 'react'
 import {
     CheckCircle2,
     ChevronDown,
@@ -15,6 +15,7 @@ import ChallengeFeedbackBanner from '@/components/challenge-feedback-banner'
 import type { EssayBossChallenge } from '@/lib/types'
 import { cn } from '@/lib/utils'
 import { notifyLearningStorageChange } from '@/lib/progress-storage'
+import { CloudSyncContext } from '@/components/cloud-sync-provider'
 
 type Props = {
     challenge: EssayBossChallenge
@@ -47,6 +48,7 @@ export default function EssayBossChallengeView({
     onContinue,
     onSkip,
 }: Props) {
+    const { isLoading: isCloudSyncLoading } = useContext(CloudSyncContext)
     const storageKey = `librelingo-essay-draft-${challenge.id}`
     const [essayText, setEssayText] = useState('')
     const [showSample, setShowSample] = useState(false)
@@ -57,14 +59,14 @@ export default function EssayBossChallengeView({
     )
 
     useEffect(() => {
-        if (typeof window === 'undefined') {
+        if (isCloudSyncLoading || typeof window === 'undefined') {
             return
         }
         const saved = window.localStorage.getItem(storageKey)
         if (saved) {
             setEssayText(saved)
         }
-    }, [storageKey])
+    }, [isCloudSyncLoading, storageKey])
 
     const handleChange = (value: string) => {
         setEssayText(value)

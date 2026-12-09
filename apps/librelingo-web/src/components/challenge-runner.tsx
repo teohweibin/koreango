@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useMemo, useState } from 'react'
+import { useContext, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import {
@@ -27,7 +27,11 @@ import ShortInputChallengeView from '@/components/challenges/short-input-challen
 import { playFeedbackSound, stopAllSpeech } from '@/lib/audio'
 import type { Challenge } from '@/lib/types'
 import { cn } from '@/lib/utils'
-import { notifyLearningStorageChange } from '@/lib/progress-storage'
+import {
+    notifyLearningStorageChange,
+    removeLearningStorageItem,
+} from '@/lib/progress-storage'
+import { CloudSyncContext } from '@/components/cloud-sync-provider'
 
 type Props = {
     courseId: string
@@ -139,6 +143,7 @@ export default function ChallengeRunner({
     introductionMarkdown,
     courseHref,
 }: Props) {
+    const { isLoading: isCloudSyncLoading } = useContext(CloudSyncContext)
     const searchParameters = useSearchParams()
     const initialTypeParameter = searchParameters.get('type') as
         | FilterKey
@@ -198,12 +203,13 @@ export default function ChallengeRunner({
     const sessionStorageKey = `librelingo-session-${courseId}-${skillSlug}-${activeFilter}`
 
     useEffect(() => {
+        if (isCloudSyncLoading) return
         stopAllSpeech()
         setIsSessionRestored(false)
         const emptyStats = { correct: 0, incorrect: 0, skipped: 0 }
 
         if (sessionSeed > 0) {
-            window.localStorage.removeItem(sessionStorageKey)
+            removeLearningStorageItem(sessionStorageKey)
             setCurrentIndex(0)
             setStats(emptyStats)
             setIsSessionRestored(true)
@@ -224,7 +230,14 @@ export default function ChallengeRunner({
             setStats(emptyStats)
         }
         setIsSessionRestored(true)
-    }, [activeFilter, courseId, sessionSeed, sessionStorageKey, skillSlug])
+    }, [
+        activeFilter,
+        courseId,
+        isCloudSyncLoading,
+        sessionSeed,
+        sessionStorageKey,
+        skillSlug,
+    ])
 
     useEffect(() => {
         return () => {
@@ -237,10 +250,16 @@ export default function ChallengeRunner({
     const currentChallenge = activeQueue[currentIndex]
 
     useEffect(() => {
-        if (!isSessionRestored || typeof window === 'undefined') return
+        if (
+            isCloudSyncLoading ||
+            !isSessionRestored ||
+            typeof window === 'undefined'
+        )
+            return
         if (isFinished) {
-            window.localStorage.removeItem(sessionStorageKey)
-            notifyLearningStorageChange(sessionStorageKey)
+            // Also deletes the cloud copy, so a finished session cannot
+            // be restored on reload or on another device.
+            removeLearningStorageItem(sessionStorageKey)
             return
         }
         window.localStorage.setItem(
@@ -248,10 +267,29 @@ export default function ChallengeRunner({
             JSON.stringify({ currentIndex, stats })
         )
         notifyLearningStorageChange(sessionStorageKey)
-    }, [currentIndex, isFinished, isSessionRestored, sessionStorageKey, stats])
+    }, [
+        currentIndex,
+        isCloudSyncLoading,
+        isFinished,
+        isSessionRestored,
+        sessionStorageKey,
+        stats,
+    ])
+
+    // Count each finished session once, even if effects re-run.
+    const hasRecordedCompletionReference = useRef(false)
 
     useEffect(() => {
-        if (isFinished && typeof window !== 'undefined') {
+        if (!isFinished) {
+            hasRecordedCompletionReference.current = false
+            return
+        }
+        if (
+            !isCloudSyncLoading &&
+            !hasRecordedCompletionReference.current &&
+            typeof window !== 'undefined'
+        ) {
+            hasRecordedCompletionReference.current = true
             playFeedbackSound('complete')
             const progressKey = `librelingo-progress-${courseId}`
             try {
@@ -268,7 +306,7 @@ export default function ChallengeRunner({
                 // ignore storage errors
             }
         }
-    }, [courseId, isFinished, skillSlug])
+    }, [courseId, isCloudSyncLoading, isFinished, skillSlug])
 
     const handleResult = (isCorrect: boolean) => {
         playFeedbackSound(isCorrect ? 'correct' : 'wrong')

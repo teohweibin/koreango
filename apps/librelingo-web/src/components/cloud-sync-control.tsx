@@ -7,7 +7,7 @@ import { CloudSyncContext } from '@/components/cloud-sync-provider'
 import { getSupabaseBrowserClient } from '@/lib/supabase-browser'
 
 export default function CloudSyncControl() {
-    const { configured, isLoading, syncNow, user } =
+    const { configured, isLoading, signOut, syncNow, user } =
         useContext(CloudSyncContext)
     const [isOpen, setIsOpen] = useState(false)
     const [isSignUp, setIsSignUp] = useState(false)
@@ -106,9 +106,10 @@ export default function CloudSyncControl() {
                                     type="button"
                                     size="sm"
                                     variant="outline"
-                                    onClick={() =>
-                                        void getSupabaseBrowserClient()?.auth.signOut()
-                                    }
+                                    onClick={() => {
+                                        close()
+                                        void signOut()
+                                    }}
                                 >
                                     <LogOut className="mr-1 h-3.5 w-3.5" />
                                     Sign out

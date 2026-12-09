@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useEffect, useMemo, useState } from 'react'
+import { useContext, useEffect, useMemo, useState } from 'react'
 import {
     BookOpen,
     Check,
@@ -16,6 +16,7 @@ import {
     Trophy,
 } from 'lucide-react'
 import type { CourseModule } from '@/lib/types'
+import { CloudSyncContext } from '@/components/cloud-sync-provider'
 
 type Props = {
     courseId: string
@@ -42,6 +43,7 @@ export default function KoreanCoursePath({
     languageName,
     modules,
 }: Props) {
+    const { isLoading: isCloudSyncLoading } = useContext(CloudSyncContext)
     const skills = useMemo(
         () => modules.flatMap((module) => module.skills),
         [modules]
@@ -51,6 +53,7 @@ export default function KoreanCoursePath({
     >({})
 
     useEffect(() => {
+        if (isCloudSyncLoading) return
         try {
             setCompletedSkills(
                 JSON.parse(
@@ -62,7 +65,7 @@ export default function KoreanCoursePath({
         } catch {
             setCompletedSkills({})
         }
-    }, [courseId])
+    }, [courseId, isCloudSyncLoading])
 
     const completedCount = skills.filter(
         (skill) => completedSkills[skill.practiceHref]
