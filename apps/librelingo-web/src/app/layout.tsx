@@ -15,7 +15,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     return (
         <html lang="en" suppressHydrationWarning>
             <head />
-            <body className="min-h-screen bg-slate-50 font-sans text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+            <body className="min-h-screen bg-slate-50 font-sans text-slate-900 antialiased dark:bg-[#1b2520] dark:text-[#edf2e8]">
                 <div className="container px-0 sm:px-4">{children}</div>
                 <ThemeToggle />
             </body>

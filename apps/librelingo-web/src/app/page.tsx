@@ -13,10 +13,10 @@ export default async function Home() {
     return (
         <main className="mx-auto max-w-3xl px-4 py-8">
             <div className="mb-6 space-y-1">
-                <h1 className="text-3xl font-extrabold tracking-tight text-slate-900">
+                <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-[#f1f5ec]">
                     LibreLingo Courses
                 </h1>
-                <p className="text-sm text-slate-600">
+                <p className="text-sm text-slate-600 dark:text-[#c9d4c7]">
                     Open-source interactive language learning · Select a course
                     to begin
                 </p>
