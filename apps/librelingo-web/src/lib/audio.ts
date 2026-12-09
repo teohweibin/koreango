@@ -31,8 +31,15 @@ export function stopAllSpeech(): void {
         activeAudio = undefined
     }
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-        window.speechSynthesis.cancel()
+        cancelWebSpeech()
     }
+}
+
+// Calling cancel() and then speak() straight away can make Safari and
+// Chrome drop the new sentence, so only cancel when something is queued.
+function cancelWebSpeech() {
+    const synth = window.speechSynthesis
+    if (synth.speaking || synth.pending) synth.cancel()
 }
 
 export function speakWithWebSpeech(
@@ -47,7 +54,7 @@ export function speakWithWebSpeech(
         return false
     }
 
-    window.speechSynthesis.cancel()
+    cancelWebSpeech()
 
     const utterance = new SpeechSynthesisUtterance(text)
     utterance.lang = languageTag
@@ -78,6 +85,8 @@ export function speakWithWebSpeech(
     })
 
     onStart?.()
+    // Speech can be left paused after the tab was in the background.
+    window.speechSynthesis.resume()
     window.speechSynthesis.speak(utterance)
     return true
 }

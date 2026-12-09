@@ -203,8 +203,9 @@ export default function ChallengeRunner({
     const sessionStorageKey = `librelingo-session-${courseId}-${skillSlug}-${activeFilter}`
 
     useEffect(() => {
+        // Do not stop speech here: this runs after the new question has
+        // mounted, so it would cancel the question's auto-played audio.
         if (isCloudSyncLoading) return
-        stopAllSpeech()
         setIsSessionRestored(false)
         const emptyStats = { correct: 0, incorrect: 0, skipped: 0 }
 
@@ -491,7 +492,10 @@ export default function ChallengeRunner({
                         <Button
                             type="button"
                             variant="outline"
-                            onClick={() => setSessionSeed((value) => value + 1)}
+                            onClick={() => {
+                                stopAllSpeech()
+                                setSessionSeed((value) => value + 1)
+                            }}
                             className="gap-2"
                         >
                             <RotateCcw className="h-4 w-4" />
@@ -583,7 +587,10 @@ export default function ChallengeRunner({
                     <button
                         key={filterItem.key}
                         type="button"
-                        onClick={() => setActiveFilter(filterItem.key)}
+                        onClick={() => {
+                            stopAllSpeech()
+                            setActiveFilter(filterItem.key)
+                        }}
                         className={cn(
                             'rounded-full border px-3 py-1 text-xs font-semibold transition',
                             activeFilter === filterItem.key
