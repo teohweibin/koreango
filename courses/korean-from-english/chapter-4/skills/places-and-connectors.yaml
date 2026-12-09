@@ -1,0 +1,224 @@
+Skill:
+  Name: "4.2 Places & Connectors"
+  Id: ch4-places-connectors
+
+New words:
+  - Word: 학교
+    Translation: school
+
+  - Word: 도서관
+    Translation: library
+
+  - Word: 카페
+    Translation: cafe
+
+  - Word: 공원
+    Translation: park
+
+  - Word: 집에 있어요
+    Translation: to be at home
+    Also accepted:
+      - at home
+
+  - Word: 학교에 가요
+    Translation: to go to school
+    Also accepted:
+      - go to school
+
+Phrases:
+  - Phrase: 저는 도서관에서 공부해요
+    Translation: I study at the library
+
+  - Phrase: 친구가 집에 있어요
+    Translation: My friend is at home
+
+  - Phrase: 밥을 먹고 커피를 마셔요
+    Translation: I eat a meal and drink coffee
+
+  - Phrase: 공원에서 운동하고 집에서 쉬어요
+    Translation: I exercise at the park and rest at home
+
+  - Phrase: 카페에서 친구를 만나요
+    Translation: I meet a friend at the cafe
+
+  - Phrase: 도서관에서 공부하고 학교에 가요
+    Translation: I study at the library and go to school
+
+Mini-dictionary:
+  SNU Korean 1A (Chapter 4 & 5):
+    - 저는: I (polite)
+    - 도서관에서: at the library
+    - 공부해요: study
+    - 친구가: friend (subject)
+    - 집에: at/to home
+    - 있어요: is / exists
+    - 밥을: meal (object)
+    - 먹고: eat and
+    - 커피를: coffee (object)
+    - 마셔요: drink
+    - 공원에서: at the park
+    - 운동하고: exercise and
+    - 집에서: at home (action)
+    - 쉬어요: rest
+    - 카페에서: at the cafe
+    - 친구를: friend (object)
+    - 만나요: meet
+    - 공부하고: study and
+    - 학교에: to school
+    - 가요: go
+
+  English:
+    - school: 학교
+    - library: 도서관
+    - cafe: 카페
+    - park: 공원
+    - to: 에
+    - be: 있어요
+    - at: 에 / 에서
+    - home: 집
+    - go: 가요
+    - I: 저는
+    - study: 공부해요
+    - the: 그
+    - My: 제
+    - friend: 친구
+    - is: 있어요
+    - eat: 먹어요
+    - a: 하나
+    - meal: 밥
+    - and: -고
+    - drink: 마셔요
+    - coffee: 커피
+    - exercise: 운동해요
+    - rest: 쉬어요
+    - meet: 만나요
+
+Extra challenges:
+  - type: particleCloze
+    prompt: "‘에’와 ‘에서’ 중 알맞은 조사를 고르세요. (Choose between 에 and 에서)"
+    sentenceBefore: "저는 지금 학교"
+    sentenceAfter: " 가요."
+    translation: "I am going to school now."
+    options: ["에", "에서", "을", "를"]
+    answer: "에"
+    explanation: "‘가다’ (to go) indicates destination/direction, so use ‘에’ (학교에 가요)."
+
+  - type: particleCloze
+    prompt: "‘에’와 ‘에서’ 중 알맞은 조사를 고르세요. (Choose between 에 and 에서)"
+    sentenceBefore: "민수 씨는 도서관"
+    sentenceAfter: " 한국어를 공부해요."
+    translation: "Minsu studies Korean at the library."
+    options: ["에", "에서", "가", "를"]
+    answer: "에서"
+    explanation: "‘공부하다’ is an active action taking place at the library, so use ‘에서’ (도서관에서 공부해요)."
+
+  - type: particleCloze
+    prompt: "‘에’와 ‘에서’ 중 알맞은 조사를 고르세요. (Choose between 에 and 에서)"
+    sentenceBefore: "어머니는 지금 집"
+    sentenceAfter: " 계세요."
+    translation: "My mother is at home right now."
+    options: ["에", "에서", "을", "이"]
+    answer: "에"
+    explanation: "Static existence verbs (‘있다 / 계시다’) take ‘에’ to mark where someone exists (집에 계세요)."
+
+  - type: particleCloze
+    prompt: "빈칸에 알맞은 조사를 고르세요. (Choose the right particle)"
+    sentenceBefore: "우리는 공원"
+    sentenceAfter: " 운동하고 이야기를 해요."
+    translation: "We exercise and chat at the park."
+    options: ["에", "에서", "를", "가"]
+    answer: "에서"
+    explanation: "Exercising and talking are actions happening at the park, so use ‘에서’ (공원에서)."
+
+  - type: qaInput
+    mode: ask
+    prompt: "주어진 대답을 보고 알맞은 질문을 쓰세요. (Write a question based on the answer)"
+    givenText: "도서관에서 공부하고 카페에서 커피를 마셔요."
+    givenTranslation: "I study at the library and drink coffee at a cafe."
+    hint: "Ask where they study or what they do today."
+    acceptedAnswers:
+      - "어디에서 공부해요?"
+      - "오늘 뭐 해요?"
+      - "주말에 뭐 해요?"
+      - "어디에서 공부하고 뭐 해요?"
+      - "보통 주말에 뭐 해요?"
+    chips: ["어디에서", "공부해요?", "오늘", "뭐", "해요?", "주말에", "가세요?"]
+    explanation: "Answers listing activities and locations match questions like ‘오늘 뭐 해요?’ or ‘어디에서 공부해요?’."
+
+  - type: qaInput
+    mode: answer
+    prompt: "질문을 읽고 ‘-고’를 사용해 대답해 보세요. (Answer using the -고 connector)"
+    givenText: "보통 학교 수업 후에 뭐 해요?"
+    givenTranslation: "What do you usually do after school class?"
+    hint: "Combine two actions with ‘-고’, e.g. 밥을 먹고 도서관에서 공부해요."
+    acceptedAnswers:
+      - "밥을 먹고 도서관에서 공부해요."
+      - "밥을 먹고 공부해요."
+      - "친구를 만나고 커피를 마셔요."
+      - "운동하고 집에서 쉬어요."
+      - "집에 가고 쉬어요."
+      - "도서관에서 공부하고 집에 가요."
+    chips: ["밥을", "먹고", "도서관에서", "공부해요.", "친구를", "만나고", "커피를", "마셔요.", "쉬어요."]
+    explanation: "Attach ‘-고’ to the first verb stem (먹고, 만나고, 운동하고, 공부하고) to connect two actions in sequence."
+
+  - type: contextCloze
+    prompt: "문맥에 알맞은 연결 표현을 고르세요. (Choose the right phrase)"
+    sentenceBefore: "아침에 밥을 "
+    sentenceAfter: " 학교에 가요."
+    translation: "In the morning, I eat a meal and go to school."
+    options: ["먹고", "마시고", "만나고", "쉬고"]
+    answer: "먹고"
+    explanation: "‘밥을 먹다’ + ‘-고’ → ‘밥을 먹고’ (eat a meal and...)."
+
+  - type: contextCloze
+    prompt: "문맥에 알맞은 장소를 고르세요. (Choose the right place)"
+    sentenceBefore: "날씨가 좋아서 "
+    sentenceAfter: "에서 산책하고 운동해요."
+    translation: "The weather is nice, so I take a walk and exercise at the park."
+    options: ["공원", "도서관", "교실", "병원"]
+    answer: "공원"
+    explanation: "Taking a walk (산책하다) and exercising outdoors fits ‘공원’ (park)."
+
+  - type: dialogueOrder
+    prompt: "자연스러운 일상 대화가 되도록 4개의 문장을 순서대로 배열하세요. (Order the 4 dialogue lines logically)"
+    context: "A와 B가 학교 앞에서 만나 오늘 계획을 이야기합니다. (A and B meet in front of school and talk about today's plan.)"
+    lines:
+      - id: "d1-1"
+        speaker: "민수"
+        text: "수진 씨, 지금 어디에 가요?"
+        translation: "Sujin, where are you going now?"
+      - id: "d1-2"
+        speaker: "수진"
+        text: "도서관에 가요. 도서관에서 한국어를 공부해요."
+        translation: "I'm going to the library. I study Korean at the library."
+      - id: "d1-3"
+        speaker: "민수"
+        text: "공부하고 나서 뭐 해요?"
+        translation: "What do you do after studying?"
+      - id: "d1-4"
+        speaker: "수진"
+        text: "카페에서 친구를 만나고 커피를 마셔요."
+        translation: "I meet a friend at a cafe and drink coffee."
+    explanation: "1) Ask where Sujin is going (에 가요) → 2) Reply with destination & action (도서관에 가요 / 도서관에서 공부해요) → 3) Ask what's next (공부하고 나서) → 4) Answer with -고 plan."
+
+  - type: dialogueOrder
+    prompt: "주말 일과 대화를 순서대로 배열하세요. (Order the weekend routine dialogue)"
+    context: "지훈과 유나가 주말에 무엇을 했는지 묻고 답합니다. (Jihoon and Yuna talk about weekend activities.)"
+    lines:
+      - id: "d2-1"
+        speaker: "지훈"
+        text: "유나 씨, 주말에 보통 뭐 해요?"
+        translation: "Yuna, what do you usually do on weekends?"
+      - id: "d2-2"
+        speaker: "유나"
+        text: "저는 공원에서 운동하고 집에서 쉬어요."
+        translation: "I exercise at the park and rest at home."
+      - id: "d2-3"
+        speaker: "지훈"
+        text: "우와, 부지런하네요! 친구는 안 만나요?"
+        translation: "Wow, you're diligent! Don't you meet friends?"
+      - id: "d2-4"
+        speaker: "유나"
+        text: "일요일 오후에 식당에서 친구를 만나고 밥을 먹어요."
+        translation: "On Sunday afternoon I meet a friend at a restaurant and eat."
+    explanation: "1) General question about weekends → 2) Routine with 에서 + -고 → 3) Follow-up about friends → 4) Sunday afternoon plan."

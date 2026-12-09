@@ -1,0 +1,39 @@
+Course:
+  Language:
+    Name: SNU Korean 1A (Chapter 4 & 5)
+    IETF BCP 47: ko
+
+  For speakers of:
+    Name: English
+    IETF BCP 47: en
+
+  License:
+    Name: Attribution-ShareAlike 4.0 International
+    Short name: CC BY-SA 4.0
+    Link: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+  Repository: https://github.com/LibreLingo/LibreLingo/
+
+  Special characters:
+    - "을"
+    - "를"
+    - "이"
+    - "가"
+    - "에"
+    - "에서"
+    - "고"
+    - "요"
+    - "한"
+    - "두"
+    - "세"
+    - "네"
+    - "?"
+    - "."
+
+Modules:
+  - chapter-4
+  - chapter-5
+
+Settings:
+  Audio:
+    Enabled: True

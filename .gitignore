@@ -8,5 +8,7 @@ neovide_backtraces.log
 **/*.tsbuildinfo
 /apps/librelingo-web/out/
 /apps/librelingo-web/src/courses/*
+!/courses/korean-from-english/
 /courses/*
+!/courses/korean-from-english/
 !/apps/librelingo-web/src/courses/test-*

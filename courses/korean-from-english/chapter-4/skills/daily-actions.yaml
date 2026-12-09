@@ -1,0 +1,198 @@
+Skill:
+  Name: "4.1 Daily Actions & Particles"
+  Id: ch4-daily-actions
+
+New words:
+  - Word: 공부하다
+    Synonyms:
+      - 공부해요
+    Translation: to study
+    Also accepted:
+      - study
+
+  - Word: 밥을 먹다
+    Synonyms:
+      - 밥을 먹어요
+    Translation: to eat a meal
+    Also accepted:
+      - eat a meal
+
+  - Word: 커피를 마시다
+    Synonyms:
+      - 커피를 마셔요
+    Translation: to drink coffee
+    Also accepted:
+      - drink coffee
+
+  - Word: 운동하다
+    Synonyms:
+      - 운동해요
+    Translation: to exercise
+    Also accepted:
+      - exercise
+
+  - Word: 쉬다
+    Synonyms:
+      - 쉬어요
+    Translation: to rest
+    Also accepted:
+      - rest
+
+  - Word: 친구를 만나다
+    Synonyms:
+      - 친구를 만나요
+    Translation: to meet a friend
+    Also accepted:
+      - meet a friend
+
+Phrases:
+  - Phrase: 저는 한국어를 공부해요
+    Alternative versions:
+      - 한국어를 공부해요
+    Translation: I study Korean
+    Alternative translations:
+      - I am studying Korean
+
+  - Phrase: 저는 밥을 먹어요
+    Alternative versions:
+      - 밥을 먹어요
+    Translation: I eat a meal
+    Alternative translations:
+      - I eat rice
+
+  - Phrase: 민수 씨가 커피를 마셔요
+    Translation: Minsu drinks coffee
+
+  - Phrase: 저는 오늘 운동해요
+    Alternative versions:
+      - 오늘 운동해요
+    Translation: I exercise today
+
+  - Phrase: 주말에 집에서 쉬어요
+    Translation: I rest at home on the weekend
+
+  - Phrase: 저는 친구를 만나요
+    Alternative versions:
+      - 친구를 만나요
+    Translation: I meet a friend
+
+Mini-dictionary:
+  SNU Korean 1A (Chapter 4 & 5):
+    - 저는: I (polite topic)
+    - 한국어를: Korean (object)
+    - 공부해요: study
+    - 밥을: meal / rice (object)
+    - 먹어요: eat
+    - 민수: Minsu (name)
+    - 씨가: Mr./Ms. (subject)
+    - 커피를: coffee (object)
+    - 마셔요: drink
+    - 오늘: today
+    - 운동해요: exercise
+    - 주말에: on the weekend
+    - 집에서: at home
+    - 쉬어요: rest
+    - 친구를: friend (object)
+    - 만나요: meet
+
+  English:
+    - to: ~하다
+    - study: 공부하다
+    - eat: 먹다
+    - a: 하나
+    - meal: 밥
+    - drink: 마시다
+    - coffee: 커피
+    - exercise: 운동하다
+    - rest: 쉬다
+    - meet: 만나다
+    - friend: 친구
+    - I: 저는
+    - Korean: 한국어를
+    - Minsu: 민수 씨가
+    - drinks: 마셔요
+    - today: 오늘
+    - at: 에서
+    - home: 집
+    - on: 에
+    - the: 그
+    - weekend: 주말
+
+Extra challenges:
+  - type: particleCloze
+    prompt: "빈칸에 알맞은 목적격 조사를 고르세요. (Choose the right object particle)"
+    sentenceBefore: "저는 아침에 밥"
+    sentenceAfter: " 먹어요."
+    translation: "I eat a meal in the morning."
+    options: ["을", "를", "이", "가"]
+    answer: "을"
+    explanation: "‘밥’ ends with a final consonant (받침 ㅂ), so it takes the object particle ‘을’ (밥을 먹어요)."
+
+  - type: particleCloze
+    prompt: "빈칸에 알맞은 목적격 조사를 고르세요. (Choose the right object particle)"
+    sentenceBefore: "오후에 친구"
+    sentenceAfter: " 만나요."
+    translation: "I meet a friend in the afternoon."
+    options: ["을", "를", "에", "에서"]
+    answer: "를"
+    explanation: "‘친구’ ends with a vowel (받침 없음), so it takes the object particle ‘를’ (친구를 만나요)."
+
+  - type: particleCloze
+    prompt: "빈칸에 알맞은 목적격 조사를 고르세요. (Choose the right object particle)"
+    sentenceBefore: "매일 한국어"
+    sentenceAfter: " 공부해요."
+    translation: "I study Korean every day."
+    options: ["을", "를", "이", "에"]
+    answer: "를"
+    explanation: "‘한국어’ ends with the vowel ‘ㅓ’ (no final consonant), so use ‘를’ (한국어를 공부해요)."
+
+  - type: qaInput
+    mode: ask
+    prompt: "주어진 대답에 맞는 질문을 작성하세요. (Write a question that matches the answer)"
+    givenText: "네, 도서관에서 한국어를 공부해요."
+    givenTranslation: "Yes, I study Korean at the library."
+    hint: "Ask: 'Do you study Korean?' or 'What are you doing?'"
+    acceptedAnswers:
+      - "한국어를 공부해요?"
+      - "도서관에서 한국어를 공부해요?"
+      - "지금 뭐 해요?"
+      - "오늘 뭐 해요?"
+      - "한국어 공부해요?"
+    chips: ["한국어를", "공부해요?", "도서관에서", "지금", "뭐", "해요?", "밥을", "먹어요?"]
+    explanation: "Yes/No answers starting with ‘네’ correspond to questions like ‘한국어를 공부해요?’ or ‘도서관에서 한국어를 공부해요?’."
+
+  - type: qaInput
+    mode: answer
+    prompt: "질문을 읽고 알맞은 대답을 작성하세요. (Write a natural answer to the question)"
+    givenText: "오늘 저녁에 뭐 해요?"
+    givenTranslation: "What do you do this evening?"
+    hint: "Answer with a daily action such as meeting a friend or eating a meal."
+    acceptedAnswers:
+      - "친구를 만나요."
+      - "친구를 만나요"
+      - "저는 친구를 만나요."
+      - "밥을 먹어요."
+      - "운동해요."
+      - "집에서 쉬어요."
+      - "한국어를 공부해요."
+      - "커피를 마셔요."
+    chips: ["친구를", "만나요.", "저는", "밥을", "먹어요.", "집에서", "쉬어요.", "공부해요."]
+    explanation: "Use ‘-아/어요’ to answer about your evening plans, e.g. ‘친구를 만나요.’ or ‘집에서 쉬어요.’."
+
+  - type: contextCloze
+    prompt: "문맥에 맞는 표현을 고르세요. (Choose the expression that fits the context)"
+    sentenceBefore: "피곤해서 집에서 편하게 "
+    sentenceAfter: "."
+    translation: "Because I am tired, I rest comfortably at home."
+    options: ["쉬어요", "마셔요", "만나요", "먹어요"]
+    answer: "쉬어요"
+    explanation: "‘쉬다 → 쉬어요’ means 'to rest', which fits ‘피곤해서’ (because I'm tired)."
+
+  - type: contextCloze
+    prompt: "문맥에 맞는 표현을 고르세요. (Choose the expression that fits the context)"
+    sentenceBefore: "아침에 따뜻한 커피를 "
+    sentenceAfter: "."
+    translation: "In the morning, I drink warm coffee."
+    options: ["마셔요", "먹어요", "공부해요", "운동해요"]
+    answer: "마셔요"
+    explanation: "Beverages like coffee take the verb ‘마시다 → 마셔요’ (to drink)."

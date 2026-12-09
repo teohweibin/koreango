@@ -5,7 +5,7 @@ test('has the correct content', async ({ page }) => {
 
     const firstCard = page.getByRole('listitem').first()
 
-    await expect(page).toHaveTitle('LibreLingo')
+    await expect(page).toHaveTitle('KoreanGo')
     await expect(firstCard.getByRole('heading')).toBeVisible()
     await expect(
         firstCard.getByRole('link', { name: /Start quest/ })

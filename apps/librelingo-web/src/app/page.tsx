@@ -3,8 +3,9 @@ import { listAvailableCourses } from '@/data/course'
 import CourseCard from './course-card'
 
 export const metadata: Metadata = {
-    title: 'LibreLingo',
-    description: 'LibreLingo is an open source language-learning platform',
+    title: 'KoreanGo',
+    description:
+        'KoreanGo: gamified Korean practice for SNU Korean 1A (Chapters 4 & 5)',
 }
 
 export default async function Home() {
@@ -18,7 +19,7 @@ export default async function Home() {
                 </span>
                 <div className="relative max-w-2xl">
                     <p className="text-sm font-extrabold uppercase tracking-[0.16em] text-emerald-700 dark:text-[#2aa198]">
-                        LibreLingo quest map
+                        KoreanGo quest map
                     </p>
                     <h1 className="mt-2 text-3xl font-black tracking-tight text-slate-800 dark:text-[#eee8d5] sm:text-4xl">
                         Choose your next language quest

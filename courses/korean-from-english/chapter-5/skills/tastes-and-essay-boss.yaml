@@ -1,0 +1,258 @@
+Skill:
+  Name: "5.2 Tastes & Boss Essay"
+  Id: ch5-tastes-boss
+
+New words:
+  - Word: 맛있다
+    Synonyms:
+      - 맛있어요
+    Translation: to be delicious
+    Also accepted:
+      - delicious
+
+  - Word: 맵다
+    Synonyms:
+      - 매워요
+    Translation: to be spicy
+    Also accepted:
+      - spicy
+
+  - Word: 달다
+    Synonyms:
+      - 달아요
+    Translation: to be sweet
+    Also accepted:
+      - sweet
+
+  - Word: 짜다
+    Synonyms:
+      - 짜요
+    Translation: to be salty
+    Also accepted:
+      - salty
+
+  - Word: 불고기
+    Translation: bulgogi
+
+  - Word: 김치찌개
+    Translation: kimchi stew
+
+Phrases:
+  - Phrase: 불고기가 맛있어요
+    Translation: Bulgogi is delicious
+
+  - Phrase: 김치찌개가 아주 매워요
+    Translation: Kimchi stew is very spicy
+
+  - Phrase: 이 케이크가 달아요
+    Translation: This cake is sweet
+
+  - Phrase: 국물이 조금 짜요
+    Translation: The broth is a little salty
+
+  - Phrase: 저는 매운 음식을 잘 먹어요
+    Translation: I eat spicy food well
+
+  - Phrase: 학교 앞 식당에서 불고기가 유명해요
+    Translation: Bulgogi is famous at the restaurant in front of school
+
+Mini-dictionary:
+  SNU Korean 1A (Chapter 4 & 5):
+    - 불고기가: bulgogi (subject)
+    - 맛있어요: is delicious
+    - 김치찌개가: kimchi stew (subject)
+    - 아주: very
+    - 매워요: is spicy
+    - 이: this
+    - 케이크가: cake (subject)
+    - 달아요: is sweet
+    - 국물이: broth (subject)
+    - 조금: a little
+    - 짜요: is salty
+    - 저는: I (polite)
+    - 매운: spicy (modifier)
+    - 음식을: food (object)
+    - 잘: well
+    - 먹어요: eat
+    - 학교: school
+    - 앞: in front of
+    - 식당에서: at the restaurant
+    - 유명해요: is famous
+
+  English:
+    - to: ~다
+    - be: 이다
+    - delicious: 맛있다
+    - spicy: 맵다
+    - sweet: 달다
+    - salty: 짜다
+    - bulgogi: 불고기
+    - kimchi: 김치
+    - stew: 찌개
+    - Bulgogi: 불고기가
+    - is: 이에요 / 해요
+    - Kimchi: 김치찌개가
+    - very: 아주
+    - This: 이
+    - cake: 케이크가
+    - The: 그
+    - broth: 국물이
+    - a: 조금
+    - little: 조금
+    - I: 저는
+    - eat: 먹어요
+    - food: 음식을
+    - well: 잘
+    - famous: 유명해요
+    - at: 에서
+    - the: 그
+    - restaurant: 식당
+    - in: 에
+    - front: 앞
+    - of: 의
+    - school: 학교
+
+Extra challenges:
+  - type: particleCloze
+    prompt: "주격 조사 ‘이’와 ‘가’ 중 알맞은 것을 고르세요. (Choose between 이 and 가)"
+    sentenceBefore: "이 식당의 불고기"
+    sentenceAfter: " 정말 맛있어요."
+    translation: "The bulgogi at this restaurant is really delicious."
+    options: ["이", "가", "을", "에서"]
+    answer: "가"
+    explanation: "‘불고기’ ends with the vowel ‘ㅣ’ (no final consonant), so use ‘가’ (불고기가 맛있어요)."
+
+  - type: particleCloze
+    prompt: "주격 조사 ‘이’와 ‘가’ 중 알맞은 것을 고르세요. (Choose between 이 and 가)"
+    sentenceBefore: "오늘 비빔밥"
+    sentenceAfter: " 아주 맛있어요!"
+    translation: "Today the bibimbap is very delicious!"
+    options: ["이", "가", "를", "에"]
+    answer: "이"
+    explanation: "‘비빔밥’ ends with the final consonant ‘ㅂ’, so use ‘이’ (비빔밥이 맛있어요)."
+
+  - type: particleCloze
+    prompt: "문장에 맞는 조사를 고르세요. (Choose the right particle)"
+    sentenceBefore: "수박"
+    sentenceAfter: " 너무 달아요."
+    translation: "The watermelon is so sweet."
+    options: ["이", "가", "을", "에서"]
+    answer: "이"
+    explanation: "‘수박’ ends with final consonant ‘ㄱ’, so the subject particle is ‘이’ (수박이 달아요)."
+
+  - type: particleCloze
+    prompt: "목적격(을/를)과 주격(이/가)을 구별해 보세요. (Distinguish object vs subject particle)"
+    sentenceBefore: "저는 떡볶이"
+    sentenceAfter: " 좋아하지만, 너무 매워요."
+    translation: "I like tteokbokki, but it is too spicy."
+    options: ["를", "가", "을", "에서"]
+    answer: "를"
+    explanation: "‘좋아하다’ (to like) is a transitive verb taking an object, and ‘떡볶이’ ends with a vowel → ‘떡볶이를 좋아해요’."
+
+  - type: contextCloze
+    prompt: "음식의 맛을 나타내는 알맞은 형용사를 고르세요. (Choose the fitting taste adjective)"
+    sentenceBefore: "고추장을 많이 넣어서 떡볶이가 너무 "
+    sentenceAfter: "."
+    translation: "Because they put a lot of gochujang, the tteokbokki is too spicy."
+    options: ["매워요", "달아요", "짜요", "싱거워요"]
+    answer: "매워요"
+    explanation: "‘맵다’ conjugates irregularly (ㅂ → 우 + 어요) to ‘매워요’ (spicy)."
+
+  - type: contextCloze
+    prompt: "음식의 맛을 나타내는 알맞은 형용사를 고르세요. (Choose the fitting taste adjective)"
+    sentenceBefore: "딸기 케이크에 설탕이 많아서 아주 "
+    sentenceAfter: "."
+    translation: "The strawberry cake has a lot of sugar, so it is very sweet."
+    options: ["달아요", "매워요", "짜요", "써요"]
+    answer: "달아요"
+    explanation: "‘달다 → 달아요’ means 'sweet'."
+
+  - type: contextCloze
+    prompt: "음식의 맛을 나타내는 알맞은 형용사를 고르세요. (Choose the fitting taste adjective)"
+    sentenceBefore: "소금을 너무 많이 넣어서 국물이 "
+    sentenceAfter: "."
+    translation: "They put too much salt, so the broth is salty."
+    options: ["짜요", "달아요", "매워요", "맛있어요"]
+    answer: "짜요"
+    explanation: "‘짜다 → 짜요’ means 'salty'."
+
+  - type: qaInput
+    mode: ask
+    prompt: "대답을 보고 알맞은 질문을 작성하세요. (Write a question that elicits this answer)"
+    givenText: "네, 조금 맵지만 아주 맛있어요."
+    givenTranslation: "Yes, it's a bit spicy, but very delicious."
+    hint: "Ask if the food (e.g., kimchi stew) is spicy or delicious."
+    acceptedAnswers:
+      - "김치찌개가 매워요?"
+      - "음식이 매워요?"
+      - "매워요?"
+      - "맛있어요?"
+      - "김치찌개가 맛있어요?"
+    chips: ["김치찌개가", "매워요?", "음식이", "맛있어요?", "달아요?", "짜요?"]
+    explanation: "Questions like ‘김치찌개가 매워요?’ or ‘음식이 매워요?’ naturally elicit ‘네, 조금 맵지만 아주 맛있어요.’."
+
+  - type: qaInput
+    mode: answer
+    prompt: "친구의 질문에 맛 표현을 넣어 답해 보세요. (Answer your friend's question with a taste description)"
+    givenText: "이 식당 음식이 어때요?"
+    givenTranslation: "How is the food at this restaurant?"
+    hint: "Mention a dish with 이/가 and a taste adjective (맛있어요 / 매워요 / 달아요 / 짜요)."
+    acceptedAnswers:
+      - "불고기가 맛있어요."
+      - "불고기가 아주 맛있어요."
+      - "김치찌개가 조금 매워요."
+      - "김치찌개가 맛있어요."
+      - "음식이 맛있어요."
+      - "비빔밥이 정말 맛있어요."
+    chips: ["불고기가", "맛있어요.", "김치찌개가", "조금", "매워요.", "음식이", "아주"]
+    explanation: "Describe the food using `[음식]이/가 + 맛있어요 / 매워요 / 달아요 / 짜요`."
+
+  - type: dialogueOrder
+    prompt: "식당에서 식사하며 맛을 이야기하는 대화를 배열하세요. (Order the restaurant taste dialogue)"
+    context: "두 친구가 한국 식당에서 주문한 음식을 먹으며 이야기합니다. (Two friends eat and talk about the food.)"
+    lines:
+      - id: "d5-1"
+        speaker: "유진"
+        text: "여기 불고기 두 그릇하고 물 한 병 주세요."
+        translation: "Please give us two bowls of bulgogi and one bottle of water."
+      - id: "d5-2"
+        speaker: "점원"
+        text: "네, 여기 불고기하고 물 나왔습니다. 맛있게 드세요!"
+        translation: "Here are your bulgogi and water. Enjoy your meal!"
+      - id: "d5-3"
+        speaker: "마크"
+        text: "와, 불고기가 달고 정말 맛있어요!"
+        translation: "Wow, the bulgogi is sweet and really delicious!"
+      - id: "d5-4"
+        speaker: "유진"
+        text: "맞아요! 다음에도 여기에서 같이 밥을 먹어요."
+        translation: "Right! Let's eat together here again next time."
+    explanation: "1) Place order with counters → 2) Staff serves food → 3) Friend praises taste using 불고기가 + 맛있어요 → 4) Agree to visit again."
+
+  - type: essayBoss
+    title: "나의 일상과 좋아하는 식당"
+    prompt: "【Boss 关 · 短篇作文】请结合第 4 课和第 5 课学到的语法与词汇，写一篇 100–150 字的韩语短文，介绍你的日常生活和最喜欢的餐厅。"
+    minChars: 100
+    maxChars: 150
+    checklist:
+      - id: "daily-action"
+        label: "包含至少 2 个日常动作（공부하다, 밥을 먹다, 커피를 마시다, 운동하다, 쉬다, 친구를 만나다）"
+        keywords: ["공부", "먹", "마시", "마셔", "운동", "쉬", "만나"]
+      - id: "location-particles"
+        label: "正确区分地点助词 에（去/存在）与 에서（动作发生地）"
+        keywords: ["에 ", "에서"]
+      - id: "connector-go"
+        label: "使用连接词 -고 连接两个动作（如 먹고, 공부하고, 운동하고）"
+        keywords: ["고 "]
+      - id: "counter-ordering"
+        label: "包含固有数词+量词（한/두/세/네 + 개/잔/병/그릇/명）或点餐 -주세요"
+        keywords: ["한 ", "두 ", "세 ", "네 ", "잔", "병", "그릇", "개", "명", "주세요"]
+      - id: "taste-subject"
+        label: "使用主格助词 이/가 + 味道形容词（맛있다, 맵다, 달다, 짜다）"
+        keywords: ["맛있", "매워", "맵", "달아", "짜"]
+    sampleEssay: "저는 매일 아침 도서관에서 한국어를 공부하고 공원에서 운동해요. 오후에는 카페에서 친구를 만나고 커피 두 잔을 마셔요. 제가 좋아하는 식당은 학교 앞에 있어요. 불고기가 맛있고 김치찌개는 조금 매워요. 오늘도 친구하고 비빔밥 두 그릇을 먹고 쉴 거예요."
+    sampleTranslation: "我每天早上在图书馆学习韩语，然后在公园运动。下午在咖啡馆见朋友并喝两杯咖啡。我喜欢的餐厅在学校前面。烤牛肉很好吃，泡菜汤有点辣。今天也和朋友吃两碗拌饭然后休息。"
+    sampleNotes:
+      - "도서관에서 공부하고 (에서动作地 + -고连接) / 학교 앞에 있어요 (에静态存在)"
+      - "커피 두 잔 / 비빔밥 두 그릇 (固有数词 두 + 量词 잔/그릇)"
+      - "불고기가 정말 맛있어요 (主格助词 가 + 味道形容词 맛있다)"

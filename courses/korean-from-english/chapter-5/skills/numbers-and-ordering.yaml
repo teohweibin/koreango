@@ -1,0 +1,227 @@
+Skill:
+  Name: "5.1 Numbers & Ordering"
+  Id: ch5-numbers-ordering
+
+New words:
+  - Word: 한 잔
+    Translation: one cup
+
+  - Word: 두 병
+    Translation: two bottles
+
+  - Word: 세 그릇
+    Translation: three bowls
+
+  - Word: 네 개
+    Translation: four items
+
+  - Word: 두 명
+    Translation: two people
+
+  - Word: 세 분
+    Translation: three guests
+
+Phrases:
+  - Phrase: 뭐 드릴까요?
+    Translation: What can I get you?
+
+  - Phrase: 몇 분이세요?
+    Translation: How many people?
+
+  - Phrase: 커피 한 잔 주세요
+    Translation: Please give me one cup of coffee
+
+  - Phrase: 물 두 병 주세요
+    Translation: Please give me two bottles of water
+
+  - Phrase: 비빔밥 세 그릇 주세요
+    Translation: Please give me three bowls of bibimbap
+
+  - Phrase: 만두 네 개 주세요
+    Translation: Please give me four dumplings
+
+Mini-dictionary:
+  SNU Korean 1A (Chapter 4 & 5):
+    - 뭐: what
+    - 드릴까요: shall I give (you)
+    - 몇: how many
+    - 분이세요: people (honorific) are you
+    - 커피: coffee
+    - 한: one (before counter)
+    - 잔: cup (counter)
+    - 주세요: please give
+    - 물: water
+    - 두: two (before counter)
+    - 병: bottle (counter)
+    - 비빔밥: bibimbap
+    - 세: three (before counter)
+    - 그릇: bowl (counter)
+    - 만두: dumpling(s)
+    - 네: four (before counter)
+    - 개: item (counter)
+
+  English:
+    - one: 한
+    - cup: 잔
+    - two: 두
+    - bottles: 병
+    - three: 세
+    - bowls: 그릇
+    - four: 네
+    - items: 개
+    - people: 명
+    - guests: 분
+    - What: 뭐
+    - can: ~ㄹ까요
+    - I: 제가
+    - get: 드리다
+    - you: 손님께
+    - How: 몇
+    - many: 몇
+    - Please: 주세요
+    - give: 주세요
+    - me: 저에게
+    - of: 의
+    - coffee: 커피
+    - water: 물
+    - bibimbap: 비빔밥
+    - dumplings: 만두
+
+Extra challenges:
+  - type: contextCloze
+    prompt: "고유어 수사와 알맞은 단위 명사를 고르세요. (Choose the right number + counter)"
+    sentenceBefore: "따뜻한 녹차 "
+    sentenceAfter: " 주세요."
+    translation: "Please give me one cup of warm green tea."
+    options: ["한 잔", "하나 잔", "한 병", "한 그릇"]
+    answer: "한 잔"
+    explanation: "‘하나’ contracts to ‘한’ before a counter, and cups of tea/coffee use the counter ‘잔’ → ‘한 잔’."
+
+  - type: contextCloze
+    prompt: "고유어 수사와 알맞은 단위 명사를 고르세요. (Choose the right number + counter)"
+    sentenceBefore: "여기 김치찌개 "
+    sentenceAfter: " 하고 공기밥 두 개 주세요."
+    translation: "Here, please give us two bowls of kimchi stew and two bowls of rice."
+    options: ["두 그릇", "둘 그릇", "두 병", "두 잔"]
+    answer: "두 그릇"
+    explanation: "‘둘’ contracts to ‘두’, and bowls of soup/stew/noodles use ‘그릇’ → ‘두 그릇’."
+
+  - type: contextCloze
+    prompt: "고유어 수사와 알맞은 단위 명사를 고르세요. (Choose the right number + counter)"
+    sentenceBefore: "시원한 콜라 "
+    sentenceAfter: " 주세요."
+    translation: "Please give me three bottles of cold cola."
+    options: ["세 병", "셋 병", "세 그릇", "세 명"]
+    answer: "세 병"
+    explanation: "‘셋’ contracts to ‘세’ before counters, and bottled drinks take ‘병’ → ‘세 병’."
+
+  - type: contextCloze
+    prompt: "고유어 수사와 알맞은 단위 명사를 고르세요. (Choose the right number + counter)"
+    sentenceBefore: "군만두 "
+    sentenceAfter: " 포장해 주세요."
+    translation: "Please pack four fried dumplings to go."
+    options: ["네 개", "넷 개", "네 병", "네 분"]
+    answer: "네 개"
+    explanation: "‘넷’ contracts to ‘네’ before counters, and individual food items take ‘개’ → ‘네 개’."
+
+  - type: contextCloze
+    prompt: "손님 수를 세는 정중한 표현을 고르세요. (Choose the polite counter for guests)"
+    sentenceBefore: "어서 오세요! 모두 "
+    sentenceAfter: "이세요?"
+    translation: "Welcome! How many people are in your party?"
+    options: ["몇 분", "몇 개", "몇 잔", "몇 그릇"]
+    answer: "몇 분"
+    explanation: "Restaurant staff politely count guests using ‘분’ (‘몇 분이세요?’), while customers reply with ‘명’ (‘세 명이에요’)."
+
+  - type: particleCloze
+    prompt: "빈칸에 알맞은 조사를 고르세요. (Choose the right particle)"
+    sentenceBefore: "저는 식당"
+    sentenceAfter: " 비빔밥을 시켰어요."
+    translation: "I ordered bibimbap at the restaurant."
+    options: ["에서", "에", "을", "가"]
+    answer: "에서"
+    explanation: "Ordering food is an action performed at the restaurant, so use ‘에서’ (식당에서)."
+
+  - type: particleCloze
+    prompt: "빈칸에 알맞은 조사를 고르세요. (Choose the right particle)"
+    sentenceBefore: "아이스 아메리카노"
+    sentenceAfter: " 두 잔 주세요."
+    translation: "Please give me two iced Americanos."
+    options: ["(없음 / 를)", "에", "에서", "이"]
+    answer: "(없음 / 를)"
+    explanation: "When ordering with ‘주세요’, nouns directly before a number+counter either have no particle or take ‘를’ (e.g. 커피 두 잔 주세요 / 커피를 두 잔 주세요)."
+
+  - type: qaInput
+    mode: ask
+    prompt: "점원의 대답이 나올 수 있는 손님의 질문을 쓰세요. (Write the customer's question for this waiter's answer)"
+    givenText: "네, 비빔밥이 아주 맛있어요."
+    givenTranslation: "Yes, the bibimbap is very delicious."
+    hint: "Ask what food is delicious here or if bibimbap is good."
+    acceptedAnswers:
+      - "비빔밥이 맛있어요?"
+      - "여기 뭐가 맛있어요?"
+      - "이 식당에서 뭐가 맛있어요?"
+      - "비빔밥 맛있어요?"
+    chips: ["비빔밥이", "맛있어요?", "여기", "뭐가", "불고기가", "매워요?"]
+    explanation: "Since the answer starts with ‘네, 비빔밥이...’, the natural question is ‘비빔밥이 맛있어요?’."
+
+  - type: qaInput
+    mode: answer
+    prompt: "점원의 질문에 맞게 주문해 보세요. (Reply to the waiter's question with your order)"
+    givenText: "어서 오세요, 손님. 뭐 드릴까요?"
+    givenTranslation: "Welcome. What can I get for you?"
+    hint: "Order a dish/drink with a contracted number + counter + 주세요."
+    acceptedAnswers:
+      - "비빔밥 한 그릇 주세요."
+      - "불고기 한 그릇 주세요."
+      - "커피 한 잔 주세요."
+      - "물 두 병 주세요."
+      - "김밥 두 개 주세요."
+      - "김치찌개 한 그릇 주세요."
+      - "비빔밥 두 그릇하고 물 한 병 주세요."
+    chips: ["비빔밥", "한", "그릇", "주세요.", "커피", "잔", "물", "두", "병"]
+    explanation: "Use `[Item] + [한/두/세/네] + [그릇/잔/병/개] + 주세요.` to place an order politely."
+
+  - type: dialogueOrder
+    prompt: "식당에 들어가서 주문하는 대화를 순서대로 배열하세요. (Order the restaurant entrance & ordering dialogue)"
+    context: "손님 두 명이 식당에 들어가서 음식을 주문합니다. (Two customers enter a restaurant and order.)"
+    lines:
+      - id: "d3-1"
+        speaker: "점원"
+        text: "어서 오세요! 몇 분이세요?"
+        translation: "Welcome! How many people are there?"
+      - id: "d3-2"
+        speaker: "손님"
+        text: "두 명이에요. 창가 자리 있어요?"
+        translation: "Two people. Do you have a window seat?"
+      - id: "d3-3"
+        speaker: "점원"
+        text: "네, 이쪽으로 오세요. 뭐 드릴까요?"
+        translation: "Yes, come this way. What can I get for you?"
+      - id: "d3-4"
+        speaker: "손님"
+        text: "비빔밥 두 그릇하고 콜라 한 병 주세요."
+        translation: "Please give us two bowls of bibimbap and one bottle of cola."
+    explanation: "1) Greeting & asking party size → 2) Answering ‘두 명이에요’ & asking for a seat → 3) Showing seat & asking ‘뭐 드릴까요?’ → 4) Placing the order with counters."
+
+  - type: dialogueOrder
+    prompt: "카페에서 음료와 디저트를 주문하는 대화를 배열하세요. (Order the cafe dialogue)"
+    context: "유나가 카페에서 친구와 마실 음료를 주문합니다. (Yuna orders drinks at a cafe.)"
+    lines:
+      - id: "d4-1"
+        speaker: "직원"
+        text: "안녕하세요. 주문하시겠어요?"
+        translation: "Hello. Would you like to order?"
+      - id: "d4-2"
+        speaker: "유나"
+        text: "네, 아이스 아메리카노 두 잔 주세요."
+        translation: "Yes, two iced Americanos please."
+      - id: "d4-3"
+        speaker: "직원"
+        text: "드시고 가세요, 포장해 드릴까요?"
+        translation: "Is it for here or to go?"
+      - id: "d4-4"
+        speaker: "유나"
+        text: "여기에서 먹고 갈게요. 물 한 잔도 주세요."
+        translation: "We'll have it here. Please also give us a cup of water."
+    explanation: "1) Staff asks if ready to order → 2) Customer orders drinks with ‘두 잔’ → 3) Staff asks for here/to go → 4) Customer answers ‘여기에서’ and adds water."

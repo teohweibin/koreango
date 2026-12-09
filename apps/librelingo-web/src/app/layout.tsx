@@ -5,8 +5,9 @@ import CloudSyncControl from '@/components/cloud-sync-control'
 import CloudSyncProvider from '@/components/cloud-sync-provider'
 
 export const metadata: Metadata = {
-    title: 'LibreLingo',
-    description: 'LibreLingo is an open source language-learning platform',
+    title: 'KoreanGo',
+    description:
+        'KoreanGo: gamified Korean practice for SNU Korean 1A (Chapters 4 & 5)',
 }
 
 type RootLayoutProps = {
