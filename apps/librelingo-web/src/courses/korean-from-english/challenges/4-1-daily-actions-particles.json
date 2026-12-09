@@ -1,0 +1,1021 @@
+{
+  "id": "109d1bf81810",
+  "levels": 3,
+  "challenges": [
+    {
+      "type": "options",
+      "formInTargetLanguage": "저는 한국어를 공부해요",
+      "meaningInSourceLanguage": "I study Korean",
+      "id": "e94f206f14fa",
+      "priority": 0,
+      "group": "2253f1d35848"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "저는 한국어를 공부해요",
+      "meaning": "I study Korean",
+      "audio": "84a0be1401008e8d847984ecb1da7f9794adff6c397240d6e90d96244909611b",
+      "id": "13326ec51986",
+      "priority": 1,
+      "group": "2253f1d35848"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "study",
+          "definition": "공부하다\n공부해요"
+        },
+        {
+          "word": "Korean",
+          "definition": "한국어를"
+        }
+      ],
+      "chips": [
+        "저는",
+        "한국어를",
+        "공부해요",
+        "먹어요",
+        "쉬어요"
+      ],
+      "solutions": [
+        [
+          "저는",
+          "한국어를",
+          "공부해요"
+        ],
+        [
+          "한국어를",
+          "공부해요"
+        ]
+      ],
+      "formattedSolution": "저는 한국어를 공부해요",
+      "id": "08954b464c3a",
+      "priority": 2,
+      "group": "2253f1d35848"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "저는",
+          "definition": "I (polite topic)\nI (polite)"
+        },
+        {
+          "word": "한국어를",
+          "definition": "Korean (object)"
+        },
+        {
+          "word": "공부해요",
+          "definition": "study"
+        }
+      ],
+      "chips": [
+        "I",
+        "study",
+        "Korean",
+        "a",
+        "at"
+      ],
+      "solutions": [
+        [
+          "I",
+          "study",
+          "Korean"
+        ],
+        [
+          "I",
+          "am",
+          "studying",
+          "Korean"
+        ]
+      ],
+      "formattedSolution": "I study Korean",
+      "id": "1e2fbd12ddb6",
+      "priority": 2,
+      "group": "2253f1d35848"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "저는 밥을 먹어요",
+      "meaningInSourceLanguage": "I eat a meal",
+      "id": "a65c6369db93",
+      "priority": 0,
+      "group": "4b995f696142"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "저는 밥을 먹어요",
+      "meaning": "I eat a meal",
+      "audio": "fe8a0f555ac886f3af8c749f741715753554651bcbebf088c1b862e391f2bc9b",
+      "id": "72874c206cc0",
+      "priority": 1,
+      "group": "4b995f696142"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "eat",
+          "definition": "먹다\n먹어요"
+        },
+        {
+          "word": "a",
+          "definition": "조금\n하나"
+        },
+        {
+          "word": "meal",
+          "definition": "밥"
+        }
+      ],
+      "chips": [
+        "저는",
+        "밥을",
+        "먹어요",
+        "먹고",
+        "가요"
+      ],
+      "solutions": [
+        [
+          "저는",
+          "밥을",
+          "먹어요"
+        ],
+        [
+          "밥을",
+          "먹어요"
+        ]
+      ],
+      "formattedSolution": "저는 밥을 먹어요",
+      "id": "5e0476659243",
+      "priority": 2,
+      "group": "4b995f696142"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "저는",
+          "definition": "I (polite topic)\nI (polite)"
+        },
+        {
+          "word": "밥을",
+          "definition": "meal (object)\nmeal / rice (object)"
+        },
+        {
+          "word": "먹어요",
+          "definition": "eat"
+        }
+      ],
+      "chips": [
+        "I",
+        "eat",
+        "a",
+        "meal",
+        "at",
+        "am",
+        "me"
+      ],
+      "solutions": [
+        [
+          "I",
+          "eat",
+          "a",
+          "meal"
+        ],
+        [
+          "I",
+          "eat",
+          "rice"
+        ]
+      ],
+      "formattedSolution": "I eat a meal",
+      "id": "0609e3b7cfa5",
+      "priority": 2,
+      "group": "4b995f696142"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "민수 씨가 커피를 마셔요",
+      "meaningInSourceLanguage": "Minsu drinks coffee",
+      "id": "e33e6c20df17",
+      "priority": 0,
+      "group": "1ad3b7c4ce38"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "민수 씨가 커피를 마셔요",
+      "meaning": "Minsu drinks coffee",
+      "audio": "4cea6624ec46f447168acbea0b555c37a3030fa39db421a8174a972fe2646cca",
+      "id": "e56707153296",
+      "priority": 1,
+      "group": "1ad3b7c4ce38"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "Minsu",
+          "definition": "민수 씨가"
+        },
+        {
+          "word": "drinks",
+          "definition": "마셔요"
+        },
+        {
+          "word": "coffee",
+          "definition": "커피"
+        }
+      ],
+      "chips": [
+        "민수",
+        "씨가",
+        "커피를",
+        "마셔요",
+        "커피",
+        "가요",
+        "짜요"
+      ],
+      "solutions": [
+        [
+          "민수",
+          "씨가",
+          "커피를",
+          "마셔요"
+        ]
+      ],
+      "formattedSolution": "민수 씨가 커피를 마셔요",
+      "id": "2e6931eeb893",
+      "priority": 2,
+      "group": "1ad3b7c4ce38"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "민수",
+          "definition": "Minsu (name)"
+        },
+        {
+          "word": "씨가",
+          "definition": "Mr./Ms. (subject)"
+        },
+        {
+          "word": "커피를",
+          "definition": "coffee (object)"
+        },
+        {
+          "word": "마셔요",
+          "definition": "drink"
+        }
+      ],
+      "chips": [
+        "Minsu",
+        "drinks",
+        "coffee",
+        "drink",
+        "rice"
+      ],
+      "solutions": [
+        [
+          "Minsu",
+          "drinks",
+          "coffee"
+        ]
+      ],
+      "formattedSolution": "Minsu drinks coffee",
+      "id": "40d30101b14e",
+      "priority": 2,
+      "group": "1ad3b7c4ce38"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "저는 오늘 운동해요",
+      "meaningInSourceLanguage": "I exercise today",
+      "id": "d52bd10143a4",
+      "priority": 0,
+      "group": "70371b168025"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "저는 오늘 운동해요",
+      "meaning": "I exercise today",
+      "audio": "7ef211973fad8d88d8a28f1b2951ac89adb44332b104eb0995cad3c63ff6e663",
+      "id": "16a766ab1d5c",
+      "priority": 1,
+      "group": "70371b168025"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "exercise",
+          "definition": "운동하다\n운동해요"
+        },
+        {
+          "word": "today",
+          "definition": "오늘"
+        }
+      ],
+      "chips": [
+        "저는",
+        "오늘",
+        "운동해요",
+        "가요",
+        "짜요"
+      ],
+      "solutions": [
+        [
+          "저는",
+          "오늘",
+          "운동해요"
+        ],
+        [
+          "오늘",
+          "운동해요"
+        ]
+      ],
+      "formattedSolution": "저는 오늘 운동해요",
+      "id": "0d0dade8c99d",
+      "priority": 2,
+      "group": "70371b168025"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "저는",
+          "definition": "I (polite topic)\nI (polite)"
+        },
+        {
+          "word": "오늘",
+          "definition": "today"
+        },
+        {
+          "word": "운동해요",
+          "definition": "exercise"
+        }
+      ],
+      "chips": [
+        "I",
+        "exercise",
+        "today",
+        "a",
+        "is"
+      ],
+      "solutions": [
+        [
+          "I",
+          "exercise",
+          "today"
+        ]
+      ],
+      "formattedSolution": "I exercise today",
+      "id": "bb50106fc670",
+      "priority": 2,
+      "group": "70371b168025"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "주말에 집에서 쉬어요",
+      "meaningInSourceLanguage": "I rest at home on the weekend",
+      "id": "db225131791a",
+      "priority": 0,
+      "group": "b0e6f6c7444c"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "주말에 집에서 쉬어요",
+      "meaning": "I rest at home on the weekend",
+      "audio": "66dd30a91f83e84736066d18aa88d93c5a42553873cd289066ba68d3d324105a",
+      "id": "a425a9141d09",
+      "priority": 1,
+      "group": "b0e6f6c7444c"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "rest",
+          "definition": "쉬다\n쉬어요"
+        },
+        {
+          "word": "at",
+          "definition": "에 / 에서\n에서"
+        },
+        {
+          "word": "home",
+          "definition": "집"
+        },
+        {
+          "word": "on",
+          "definition": "에"
+        },
+        {
+          "word": "the",
+          "definition": "그"
+        },
+        {
+          "word": "weekend",
+          "definition": "주말"
+        }
+      ],
+      "chips": [
+        "주말에",
+        "집에서",
+        "쉬어요",
+        "집에",
+        "먹어요"
+      ],
+      "solutions": [
+        [
+          "주말에",
+          "집에서",
+          "쉬어요"
+        ]
+      ],
+      "formattedSolution": "주말에 집에서 쉬어요",
+      "id": "04c78be76e31",
+      "priority": 2,
+      "group": "b0e6f6c7444c"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "주말에",
+          "definition": "on the weekend"
+        },
+        {
+          "word": "집에서",
+          "definition": "at home\nat home (action)"
+        },
+        {
+          "word": "쉬어요",
+          "definition": "rest"
+        }
+      ],
+      "chips": [
+        "I",
+        "rest",
+        "at",
+        "home",
+        "on",
+        "the",
+        "weekend",
+        "me",
+        "one",
+        "am",
+        "eat",
+        "a",
+        "to"
+      ],
+      "solutions": [
+        [
+          "I",
+          "rest",
+          "at",
+          "home",
+          "on",
+          "the",
+          "weekend"
+        ]
+      ],
+      "formattedSolution": "I rest at home on the weekend",
+      "id": "9f5f3a1a234d",
+      "priority": 2,
+      "group": "b0e6f6c7444c"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "저는 친구를 만나요",
+      "meaningInSourceLanguage": "I meet a friend",
+      "id": "b0fa91c2ffb5",
+      "priority": 0,
+      "group": "c47a622afa3f"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "저는 친구를 만나요",
+      "meaning": "I meet a friend",
+      "audio": "11f87133c42993961ebf104584f51ed404c243c121ae8c9cb97f16ad6a4cde81",
+      "id": "44a9e0c4eed9",
+      "priority": 1,
+      "group": "c47a622afa3f"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "meet",
+          "definition": "만나다\n만나요"
+        },
+        {
+          "word": "a",
+          "definition": "조금\n하나"
+        },
+        {
+          "word": "friend",
+          "definition": "친구"
+        }
+      ],
+      "chips": [
+        "저는",
+        "친구를",
+        "만나요",
+        "친구가",
+        "가요"
+      ],
+      "solutions": [
+        [
+          "저는",
+          "친구를",
+          "만나요"
+        ],
+        [
+          "친구를",
+          "만나요"
+        ]
+      ],
+      "formattedSolution": "저는 친구를 만나요",
+      "id": "3c9e4f235417",
+      "priority": 2,
+      "group": "c47a622afa3f"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "저는",
+          "definition": "I (polite topic)\nI (polite)"
+        },
+        {
+          "word": "친구를",
+          "definition": "friend (object)"
+        },
+        {
+          "word": "만나요",
+          "definition": "meet"
+        }
+      ],
+      "chips": [
+        "I",
+        "meet",
+        "a",
+        "friend",
+        "me",
+        "eat",
+        "at"
+      ],
+      "solutions": [
+        [
+          "I",
+          "meet",
+          "a",
+          "friend"
+        ]
+      ],
+      "formattedSolution": "I meet a friend",
+      "id": "0dd46f1d2c39",
+      "priority": 2,
+      "group": "c47a622afa3f"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "공부하다",
+      "meaningInSourceLanguage": "to study",
+      "id": "e06291f4a538",
+      "priority": 0,
+      "group": "3f1755c77c68"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "공부하다",
+        "공부해요"
+      ],
+      "phrase": [
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "study",
+          "definition": "공부하다\n공부해요"
+        }
+      ],
+      "id": "b58a4edcd879",
+      "priority": 1,
+      "group": "3f1755c77c68"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "공부하다",
+      "meaning": "to study",
+      "audio": "e932c5bb1e8acc3694efe12485f554dbe059c1ad298e705885d64b1b717dae2c",
+      "id": "bb15a308977f",
+      "priority": 1,
+      "group": "3f1755c77c68"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "밥을 먹다",
+      "meaningInSourceLanguage": "to eat a meal",
+      "id": "5b7edbe1d31a",
+      "priority": 0,
+      "group": "1eb1b0f99fb0"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "밥을 먹다",
+        "밥을 먹어요"
+      ],
+      "phrase": [
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "eat",
+          "definition": "먹다\n먹어요"
+        },
+        {
+          "word": "a",
+          "definition": "조금\n하나"
+        },
+        {
+          "word": "meal",
+          "definition": "밥"
+        }
+      ],
+      "id": "cc07f93b0b56",
+      "priority": 1,
+      "group": "1eb1b0f99fb0"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "밥을 먹다",
+      "meaning": "to eat a meal",
+      "audio": "d478a94d001b28126312d5e30588d8c2bf14061b32c7a3413cf23984dba811ed",
+      "id": "41b0678e43b1",
+      "priority": 1,
+      "group": "1eb1b0f99fb0"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "커피를 마시다",
+      "meaningInSourceLanguage": "to drink coffee",
+      "id": "2299c1a9d031",
+      "priority": 0,
+      "group": "78173f14e085"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "커피를 마시다",
+        "커피를 마셔요"
+      ],
+      "phrase": [
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "drink",
+          "definition": "마셔요\n마시다"
+        },
+        {
+          "word": "coffee",
+          "definition": "커피"
+        }
+      ],
+      "id": "d7600fe64b6f",
+      "priority": 1,
+      "group": "78173f14e085"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "커피를 마시다",
+      "meaning": "to drink coffee",
+      "audio": "fc5f3f844d96c61c70b4447ac9fe91c20e7518ff1fdcf2e2e3a73dfd9398ca77",
+      "id": "5e6412202ba5",
+      "priority": 1,
+      "group": "78173f14e085"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "운동하다",
+      "meaningInSourceLanguage": "to exercise",
+      "id": "1dec77269294",
+      "priority": 0,
+      "group": "fad4795388a7"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "운동하다",
+        "운동해요"
+      ],
+      "phrase": [
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "exercise",
+          "definition": "운동하다\n운동해요"
+        }
+      ],
+      "id": "c007ff803517",
+      "priority": 1,
+      "group": "fad4795388a7"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "운동하다",
+      "meaning": "to exercise",
+      "audio": "76ae72593d0a21cdcc76befa8ff28b0c80ce7af1e214f1a1e0ab8c811b7877fa",
+      "id": "f2c67d1daee4",
+      "priority": 1,
+      "group": "fad4795388a7"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "쉬다",
+      "meaningInSourceLanguage": "to rest",
+      "id": "f149e7fd3d76",
+      "priority": 0,
+      "group": "74d881b82a27"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "쉬다",
+        "쉬어요"
+      ],
+      "phrase": [
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "rest",
+          "definition": "쉬다\n쉬어요"
+        }
+      ],
+      "id": "0e1f9b6976a7",
+      "priority": 1,
+      "group": "74d881b82a27"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "쉬다",
+      "meaning": "to rest",
+      "audio": "1e9e22ee0814b442718ca6a07ffbbe85c7488e58fef71221028b57304de5fe84",
+      "id": "0a7983856c54",
+      "priority": 1,
+      "group": "74d881b82a27"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "친구를 만나다",
+      "meaningInSourceLanguage": "to meet a friend",
+      "id": "6abe8463c709",
+      "priority": 0,
+      "group": "cbb977617394"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "친구를 만나다",
+        "친구를 만나요"
+      ],
+      "phrase": [
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "meet",
+          "definition": "만나다\n만나요"
+        },
+        {
+          "word": "a",
+          "definition": "조금\n하나"
+        },
+        {
+          "word": "friend",
+          "definition": "친구"
+        }
+      ],
+      "id": "04b44e152d73",
+      "priority": 1,
+      "group": "cbb977617394"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "친구를 만나다",
+      "meaning": "to meet a friend",
+      "audio": "80876b53f7d661cdf92a34783d27f3e8133a1953d9bdb5cf145fd99bd689b9be",
+      "id": "d811e7509a13",
+      "priority": 1,
+      "group": "cbb977617394"
+    },
+    {
+      "type": "particleCloze",
+      "prompt": "빈칸에 알맞은 목적격 조사를 고르세요. (Choose the right object particle)",
+      "sentenceBefore": "저는 아침에 밥",
+      "sentenceAfter": " 먹어요.",
+      "translation": "I eat a meal in the morning.",
+      "options": [
+        "을",
+        "를",
+        "이",
+        "가"
+      ],
+      "answer": "을",
+      "explanation": "‘밥’ ends with a final consonant (받침 ㅂ), so it takes the object particle ‘을’ (밥을 먹어요).",
+      "id": "de5dbe54cab7",
+      "group": "de5dbe54cab7",
+      "priority": 3
+    },
+    {
+      "type": "particleCloze",
+      "prompt": "빈칸에 알맞은 목적격 조사를 고르세요. (Choose the right object particle)",
+      "sentenceBefore": "오후에 친구",
+      "sentenceAfter": " 만나요.",
+      "translation": "I meet a friend in the afternoon.",
+      "options": [
+        "을",
+        "를",
+        "에",
+        "에서"
+      ],
+      "answer": "를",
+      "explanation": "‘친구’ ends with a vowel (받침 없음), so it takes the object particle ‘를’ (친구를 만나요).",
+      "id": "c1dba2936e94",
+      "group": "c1dba2936e94",
+      "priority": 3
+    },
+    {
+      "type": "particleCloze",
+      "prompt": "빈칸에 알맞은 목적격 조사를 고르세요. (Choose the right object particle)",
+      "sentenceBefore": "매일 한국어",
+      "sentenceAfter": " 공부해요.",
+      "translation": "I study Korean every day.",
+      "options": [
+        "을",
+        "를",
+        "이",
+        "에"
+      ],
+      "answer": "를",
+      "explanation": "‘한국어’ ends with the vowel ‘ㅓ’ (no final consonant), so use ‘를’ (한국어를 공부해요).",
+      "id": "84a7b773ccc0",
+      "group": "84a7b773ccc0",
+      "priority": 3
+    },
+    {
+      "type": "qaInput",
+      "mode": "ask",
+      "prompt": "주어진 대답에 맞는 질문을 작성하세요. (Write a question that matches the answer)",
+      "givenText": "네, 도서관에서 한국어를 공부해요.",
+      "givenTranslation": "Yes, I study Korean at the library.",
+      "hint": "Ask: 'Do you study Korean?' or 'What are you doing?'",
+      "acceptedAnswers": [
+        "한국어를 공부해요?",
+        "도서관에서 한국어를 공부해요?",
+        "지금 뭐 해요?",
+        "오늘 뭐 해요?",
+        "한국어 공부해요?"
+      ],
+      "chips": [
+        "한국어를",
+        "공부해요?",
+        "도서관에서",
+        "지금",
+        "뭐",
+        "해요?",
+        "밥을",
+        "먹어요?"
+      ],
+      "explanation": "Yes/No answers starting with ‘네’ correspond to questions like ‘한국어를 공부해요?’ or ‘도서관에서 한국어를 공부해요?’.",
+      "id": "5b3aafec568e",
+      "group": "5b3aafec568e",
+      "priority": 3
+    },
+    {
+      "type": "qaInput",
+      "mode": "answer",
+      "prompt": "질문을 읽고 알맞은 대답을 작성하세요. (Write a natural answer to the question)",
+      "givenText": "오늘 저녁에 뭐 해요?",
+      "givenTranslation": "What do you do this evening?",
+      "hint": "Answer with a daily action such as meeting a friend or eating a meal.",
+      "acceptedAnswers": [
+        "친구를 만나요.",
+        "친구를 만나요",
+        "저는 친구를 만나요.",
+        "밥을 먹어요.",
+        "운동해요.",
+        "집에서 쉬어요.",
+        "한국어를 공부해요.",
+        "커피를 마셔요."
+      ],
+      "chips": [
+        "친구를",
+        "만나요.",
+        "저는",
+        "밥을",
+        "먹어요.",
+        "집에서",
+        "쉬어요.",
+        "공부해요."
+      ],
+      "explanation": "Use ‘-아/어요’ to answer about your evening plans, e.g. ‘친구를 만나요.’ or ‘집에서 쉬어요.’.",
+      "id": "47f3273d422e",
+      "group": "47f3273d422e",
+      "priority": 3
+    },
+    {
+      "type": "contextCloze",
+      "prompt": "문맥에 맞는 표현을 고르세요. (Choose the expression that fits the context)",
+      "sentenceBefore": "피곤해서 집에서 편하게 ",
+      "sentenceAfter": ".",
+      "translation": "Because I am tired, I rest comfortably at home.",
+      "options": [
+        "쉬어요",
+        "마셔요",
+        "만나요",
+        "먹어요"
+      ],
+      "answer": "쉬어요",
+      "explanation": "‘쉬다 → 쉬어요’ means 'to rest', which fits ‘피곤해서’ (because I'm tired).",
+      "id": "6b0e6cd8105c",
+      "group": "6b0e6cd8105c",
+      "priority": 3
+    },
+    {
+      "type": "contextCloze",
+      "prompt": "문맥에 맞는 표현을 고르세요. (Choose the expression that fits the context)",
+      "sentenceBefore": "아침에 따뜻한 커피를 ",
+      "sentenceAfter": ".",
+      "translation": "In the morning, I drink warm coffee.",
+      "options": [
+        "마셔요",
+        "먹어요",
+        "공부해요",
+        "운동해요"
+      ],
+      "answer": "마셔요",
+      "explanation": "Beverages like coffee take the verb ‘마시다 → 마셔요’ (to drink).",
+      "id": "3b0a56b60a0a",
+      "group": "3b0a56b60a0a",
+      "priority": 3
+    }
+  ]
+}

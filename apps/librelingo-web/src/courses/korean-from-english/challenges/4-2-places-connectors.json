@@ -1,0 +1,1194 @@
+{
+  "id": "9ee8af5a80b1",
+  "levels": 3,
+  "challenges": [
+    {
+      "type": "options",
+      "formInTargetLanguage": "저는 도서관에서 공부해요",
+      "meaningInSourceLanguage": "I study at the library",
+      "id": "f3400f979f09",
+      "priority": 0,
+      "group": "6cb95988945b"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "저는 도서관에서 공부해요",
+      "meaning": "I study at the library",
+      "audio": "d3b44b6435adfd6c8b8b17ad0b46c07f08592e1ce5c03c4c638a8e2202981182",
+      "id": "8d29368d986f",
+      "priority": 1,
+      "group": "6cb95988945b"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "study",
+          "definition": "공부하다\n공부해요"
+        },
+        {
+          "word": "at",
+          "definition": "에 / 에서\n에서"
+        },
+        {
+          "word": "the",
+          "definition": "그"
+        },
+        {
+          "word": "library",
+          "definition": "도서관"
+        }
+      ],
+      "chips": [
+        "저는",
+        "도서관에서",
+        "공부해요",
+        "집에서",
+        "집에"
+      ],
+      "solutions": [
+        [
+          "저는",
+          "도서관에서",
+          "공부해요"
+        ]
+      ],
+      "formattedSolution": "저는 도서관에서 공부해요",
+      "id": "3dd760a31ebe",
+      "priority": 2,
+      "group": "6cb95988945b"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "저는",
+          "definition": "I (polite topic)\nI (polite)"
+        },
+        {
+          "word": "도서관에서",
+          "definition": "at the library"
+        },
+        {
+          "word": "공부해요",
+          "definition": "study"
+        }
+      ],
+      "chips": [
+        "I",
+        "study",
+        "at",
+        "the",
+        "library",
+        "a",
+        "am",
+        "My",
+        "to"
+      ],
+      "solutions": [
+        [
+          "I",
+          "study",
+          "at",
+          "the",
+          "library"
+        ]
+      ],
+      "formattedSolution": "I study at the library",
+      "id": "4f2099306c23",
+      "priority": 2,
+      "group": "6cb95988945b"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "친구가 집에 있어요",
+      "meaningInSourceLanguage": "My friend is at home",
+      "id": "dbd585e92791",
+      "priority": 0,
+      "group": "428c0623d1ad"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "친구가 집에 있어요",
+      "meaning": "My friend is at home",
+      "audio": "033c841f4759ff5403a770be53053d204377840c5423ad4450bbb92d5281fe8d",
+      "id": "c67eeaab8c3d",
+      "priority": 1,
+      "group": "428c0623d1ad"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "My",
+          "definition": "제"
+        },
+        {
+          "word": "friend",
+          "definition": "친구"
+        },
+        {
+          "word": "is",
+          "definition": "이에요 / 해요\n있어요"
+        },
+        {
+          "word": "at",
+          "definition": "에 / 에서\n에서"
+        },
+        {
+          "word": "home",
+          "definition": "집"
+        }
+      ],
+      "chips": [
+        "친구가",
+        "집에",
+        "있어요",
+        "먹어요",
+        "씨가"
+      ],
+      "solutions": [
+        [
+          "친구가",
+          "집에",
+          "있어요"
+        ]
+      ],
+      "formattedSolution": "친구가 집에 있어요",
+      "id": "911e5df10002",
+      "priority": 2,
+      "group": "428c0623d1ad"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "친구가",
+          "definition": "friend (subject)"
+        },
+        {
+          "word": "집에",
+          "definition": "at/to home"
+        },
+        {
+          "word": "있어요",
+          "definition": "is / exists"
+        }
+      ],
+      "chips": [
+        "My",
+        "friend",
+        "is",
+        "at",
+        "home",
+        "me",
+        "in",
+        "am",
+        "on"
+      ],
+      "solutions": [
+        [
+          "My",
+          "friend",
+          "is",
+          "at",
+          "home"
+        ]
+      ],
+      "formattedSolution": "My friend is at home",
+      "id": "5301167040a4",
+      "priority": 2,
+      "group": "428c0623d1ad"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "밥을 먹고 커피를 마셔요",
+      "meaningInSourceLanguage": "I eat a meal and drink coffee",
+      "id": "6a81600a21c8",
+      "priority": 0,
+      "group": "e65ef535c15d"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "밥을 먹고 커피를 마셔요",
+      "meaning": "I eat a meal and drink coffee",
+      "audio": "cdb9dcb5505331f7a6d413a33ce2288a81b7bb836403d5a5c85e8750edd92a53",
+      "id": "3cbce2addd39",
+      "priority": 1,
+      "group": "e65ef535c15d"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "eat",
+          "definition": "먹다\n먹어요"
+        },
+        {
+          "word": "a",
+          "definition": "조금\n하나"
+        },
+        {
+          "word": "meal",
+          "definition": "밥"
+        },
+        {
+          "word": "and",
+          "definition": "-고"
+        },
+        {
+          "word": "drink",
+          "definition": "마셔요\n마시다"
+        },
+        {
+          "word": "coffee",
+          "definition": "커피"
+        }
+      ],
+      "chips": [
+        "밥을",
+        "먹고",
+        "커피를",
+        "마셔요",
+        "커피",
+        "가요",
+        "짜요"
+      ],
+      "solutions": [
+        [
+          "밥을",
+          "먹고",
+          "커피를",
+          "마셔요"
+        ]
+      ],
+      "formattedSolution": "밥을 먹고 커피를 마셔요",
+      "id": "9a7c70c2898b",
+      "priority": 2,
+      "group": "e65ef535c15d"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "밥을",
+          "definition": "meal (object)\nmeal / rice (object)"
+        },
+        {
+          "word": "먹고",
+          "definition": "eat and"
+        },
+        {
+          "word": "커피를",
+          "definition": "coffee (object)"
+        },
+        {
+          "word": "마셔요",
+          "definition": "drink"
+        }
+      ],
+      "chips": [
+        "I",
+        "eat",
+        "a",
+        "meal",
+        "and",
+        "drink",
+        "coffee",
+        "at",
+        "am",
+        "can",
+        "on",
+        "me",
+        "in"
+      ],
+      "solutions": [
+        [
+          "I",
+          "eat",
+          "a",
+          "meal",
+          "and",
+          "drink",
+          "coffee"
+        ]
+      ],
+      "formattedSolution": "I eat a meal and drink coffee",
+      "id": "2a9a955fab5c",
+      "priority": 2,
+      "group": "e65ef535c15d"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "공원에서 운동하고 집에서 쉬어요",
+      "meaningInSourceLanguage": "I exercise at the park and rest at home",
+      "id": "17d2a9720c1d",
+      "priority": 0,
+      "group": "2988af878d9b"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "공원에서 운동하고 집에서 쉬어요",
+      "meaning": "I exercise at the park and rest at home",
+      "audio": "7c6353fad8ae8ab32983eebf0830967c0eab9dea1b4083a2571e33c462523646",
+      "id": "72f31775b650",
+      "priority": 1,
+      "group": "2988af878d9b"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "exercise",
+          "definition": "운동하다\n운동해요"
+        },
+        {
+          "word": "at",
+          "definition": "에 / 에서\n에서"
+        },
+        {
+          "word": "the",
+          "definition": "그"
+        },
+        {
+          "word": "park",
+          "definition": "공원"
+        },
+        {
+          "word": "and",
+          "definition": "-고"
+        },
+        {
+          "word": "rest",
+          "definition": "쉬다\n쉬어요"
+        },
+        {
+          "word": "at",
+          "definition": "에 / 에서\n에서"
+        },
+        {
+          "word": "home",
+          "definition": "집"
+        }
+      ],
+      "chips": [
+        "공원에서",
+        "운동하고",
+        "집에서",
+        "쉬어요",
+        "집에",
+        "먹어요",
+        "있어요"
+      ],
+      "solutions": [
+        [
+          "공원에서",
+          "운동하고",
+          "집에서",
+          "쉬어요"
+        ]
+      ],
+      "formattedSolution": "공원에서 운동하고 집에서 쉬어요",
+      "id": "c91d95929f1f",
+      "priority": 2,
+      "group": "2988af878d9b"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "공원에서",
+          "definition": "at the park"
+        },
+        {
+          "word": "운동하고",
+          "definition": "exercise and"
+        },
+        {
+          "word": "집에서",
+          "definition": "at home\nat home (action)"
+        },
+        {
+          "word": "쉬어요",
+          "definition": "rest"
+        }
+      ],
+      "chips": [
+        "I",
+        "exercise",
+        "at",
+        "the",
+        "park",
+        "and",
+        "rest",
+        "at",
+        "home",
+        "am",
+        "eat",
+        "a",
+        "me",
+        "is",
+        "on",
+        "to",
+        "can"
+      ],
+      "solutions": [
+        [
+          "I",
+          "exercise",
+          "at",
+          "the",
+          "park",
+          "and",
+          "rest",
+          "at",
+          "home"
+        ]
+      ],
+      "formattedSolution": "I exercise at the park and rest at home",
+      "id": "f75f7778f746",
+      "priority": 2,
+      "group": "2988af878d9b"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "카페에서 친구를 만나요",
+      "meaningInSourceLanguage": "I meet a friend at the cafe",
+      "id": "05a6c7e5f4b9",
+      "priority": 0,
+      "group": "c140b5d599ce"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "카페에서 친구를 만나요",
+      "meaning": "I meet a friend at the cafe",
+      "audio": "786df3941c8f550a30155383dc69ea6828ee92d3b9a76e4c226b89c227609047",
+      "id": "abe8549c53be",
+      "priority": 1,
+      "group": "c140b5d599ce"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "meet",
+          "definition": "만나다\n만나요"
+        },
+        {
+          "word": "a",
+          "definition": "조금\n하나"
+        },
+        {
+          "word": "friend",
+          "definition": "친구"
+        },
+        {
+          "word": "at",
+          "definition": "에 / 에서\n에서"
+        },
+        {
+          "word": "the",
+          "definition": "그"
+        },
+        {
+          "word": "cafe",
+          "definition": "카페"
+        }
+      ],
+      "chips": [
+        "카페에서",
+        "친구를",
+        "만나요",
+        "집에서",
+        "친구가"
+      ],
+      "solutions": [
+        [
+          "카페에서",
+          "친구를",
+          "만나요"
+        ]
+      ],
+      "formattedSolution": "카페에서 친구를 만나요",
+      "id": "4dc79f1cc771",
+      "priority": 2,
+      "group": "c140b5d599ce"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "카페에서",
+          "definition": "at the cafe"
+        },
+        {
+          "word": "친구를",
+          "definition": "friend (object)"
+        },
+        {
+          "word": "만나요",
+          "definition": "meet"
+        }
+      ],
+      "chips": [
+        "I",
+        "meet",
+        "a",
+        "friend",
+        "at",
+        "the",
+        "cafe",
+        "me",
+        "eat",
+        "am",
+        "and",
+        "can",
+        "The"
+      ],
+      "solutions": [
+        [
+          "I",
+          "meet",
+          "a",
+          "friend",
+          "at",
+          "the",
+          "cafe"
+        ]
+      ],
+      "formattedSolution": "I meet a friend at the cafe",
+      "id": "14f7ffa84d68",
+      "priority": 2,
+      "group": "c140b5d599ce"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "도서관에서 공부하고 학교에 가요",
+      "meaningInSourceLanguage": "I study at the library and go to school",
+      "id": "427c598238b5",
+      "priority": 0,
+      "group": "1cac3875505b"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "도서관에서 공부하고 학교에 가요",
+      "meaning": "I study at the library and go to school",
+      "audio": "9d510a9b6108a504072089e7ee55334b020afa236fed2e68605f9d4cd2bf2d5c",
+      "id": "3e198d9ec760",
+      "priority": 1,
+      "group": "1cac3875505b"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "study",
+          "definition": "공부하다\n공부해요"
+        },
+        {
+          "word": "at",
+          "definition": "에 / 에서\n에서"
+        },
+        {
+          "word": "the",
+          "definition": "그"
+        },
+        {
+          "word": "library",
+          "definition": "도서관"
+        },
+        {
+          "word": "and",
+          "definition": "-고"
+        },
+        {
+          "word": "go",
+          "definition": "가요"
+        },
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "school",
+          "definition": "학교"
+        }
+      ],
+      "chips": [
+        "도서관에서",
+        "공부하고",
+        "학교에",
+        "가요",
+        "집에",
+        "학교",
+        "주말에"
+      ],
+      "solutions": [
+        [
+          "도서관에서",
+          "공부하고",
+          "학교에",
+          "가요"
+        ]
+      ],
+      "formattedSolution": "도서관에서 공부하고 학교에 가요",
+      "id": "ca9502caf439",
+      "priority": 2,
+      "group": "1cac3875505b"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "도서관에서",
+          "definition": "at the library"
+        },
+        {
+          "word": "공부하고",
+          "definition": "study and"
+        },
+        {
+          "word": "학교에",
+          "definition": "to school"
+        },
+        {
+          "word": "가요",
+          "definition": "go"
+        }
+      ],
+      "chips": [
+        "I",
+        "study",
+        "at",
+        "the",
+        "library",
+        "and",
+        "go",
+        "to",
+        "school",
+        "a",
+        "am",
+        "on",
+        "My",
+        "two",
+        "in",
+        "is",
+        "me"
+      ],
+      "solutions": [
+        [
+          "I",
+          "study",
+          "at",
+          "the",
+          "library",
+          "and",
+          "go",
+          "to",
+          "school"
+        ]
+      ],
+      "formattedSolution": "I study at the library and go to school",
+      "id": "bf5484404f0a",
+      "priority": 2,
+      "group": "1cac3875505b"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "학교",
+      "meaningInSourceLanguage": "school",
+      "id": "278b0f370c3a",
+      "priority": 0,
+      "group": "6733d46ee70c"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "학교"
+      ],
+      "phrase": [
+        {
+          "word": "school",
+          "definition": "학교"
+        }
+      ],
+      "id": "149bbff8892f",
+      "priority": 1,
+      "group": "6733d46ee70c"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "학교",
+      "meaning": "school",
+      "audio": "3acd57bd66d9fd6d388ad9cc9306efb9521f6ab75e5f98735141a26a116d1e85",
+      "id": "47994987d04e",
+      "priority": 1,
+      "group": "6733d46ee70c"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "도서관",
+      "meaningInSourceLanguage": "library",
+      "id": "d6cb6de00658",
+      "priority": 0,
+      "group": "bf1bf13beef0"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "도서관"
+      ],
+      "phrase": [
+        {
+          "word": "library",
+          "definition": "도서관"
+        }
+      ],
+      "id": "179ec31ac00e",
+      "priority": 1,
+      "group": "bf1bf13beef0"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "도서관",
+      "meaning": "library",
+      "audio": "0f3ac63e9224e0353f115173a5502edc7833ff9887902a8ddf12c1a8bb402794",
+      "id": "fd0724476696",
+      "priority": 1,
+      "group": "bf1bf13beef0"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "카페",
+      "meaningInSourceLanguage": "cafe",
+      "id": "8ceb5fe0c02b",
+      "priority": 0,
+      "group": "2fc744cb8c35"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "카페"
+      ],
+      "phrase": [
+        {
+          "word": "cafe",
+          "definition": "카페"
+        }
+      ],
+      "id": "ad5cb7b54629",
+      "priority": 1,
+      "group": "2fc744cb8c35"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "카페",
+      "meaning": "cafe",
+      "audio": "5e2beb310f07ae36b8a8ec46a67086207abae0f59c2f3b560364d09245198fab",
+      "id": "36258af0fbe4",
+      "priority": 1,
+      "group": "2fc744cb8c35"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "공원",
+      "meaningInSourceLanguage": "park",
+      "id": "960995ff75b4",
+      "priority": 0,
+      "group": "54a0ea7db21a"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "공원"
+      ],
+      "phrase": [
+        {
+          "word": "park",
+          "definition": "공원"
+        }
+      ],
+      "id": "3d1a1bfb2353",
+      "priority": 1,
+      "group": "54a0ea7db21a"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "공원",
+      "meaning": "park",
+      "audio": "52ea3ab6f2eceb26dcbb738b6328a4c990c97d8157d1d680eb3bb4ccd007a35f",
+      "id": "e2eca207a58f",
+      "priority": 1,
+      "group": "54a0ea7db21a"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "집에 있어요",
+      "meaningInSourceLanguage": "to be at home",
+      "id": "7ba33dc7f485",
+      "priority": 0,
+      "group": "6e20c8fd66fe"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "집에 있어요"
+      ],
+      "phrase": [
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "be",
+          "definition": "이다\n있어요"
+        },
+        {
+          "word": "at",
+          "definition": "에 / 에서\n에서"
+        },
+        {
+          "word": "home",
+          "definition": "집"
+        }
+      ],
+      "id": "19b64157e842",
+      "priority": 1,
+      "group": "6e20c8fd66fe"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "집에 있어요",
+      "meaning": "to be at home",
+      "audio": "19ad119421f7b099d486e20619786ae029e1467bb4a6510d9141c459e75a7d0d",
+      "id": "db7254ed739c",
+      "priority": 1,
+      "group": "6e20c8fd66fe"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "학교에 가요",
+      "meaningInSourceLanguage": "to go to school",
+      "id": "cb49de3fd92a",
+      "priority": 0,
+      "group": "23e098550fdc"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "학교에 가요"
+      ],
+      "phrase": [
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "go",
+          "definition": "가요"
+        },
+        {
+          "word": "to",
+          "definition": "~다\n~하다\n에"
+        },
+        {
+          "word": "school",
+          "definition": "학교"
+        }
+      ],
+      "id": "91e085dd6dee",
+      "priority": 1,
+      "group": "23e098550fdc"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "학교에 가요",
+      "meaning": "to go to school",
+      "audio": "3a85b12604bf6ed26087bf4d85e83ad5dc4d496b2574a12787dfb4f68f5a71f5",
+      "id": "b11637c6510d",
+      "priority": 1,
+      "group": "23e098550fdc"
+    },
+    {
+      "type": "particleCloze",
+      "prompt": "‘에’와 ‘에서’ 중 알맞은 조사를 고르세요. (Choose between 에 and 에서)",
+      "sentenceBefore": "저는 지금 학교",
+      "sentenceAfter": " 가요.",
+      "translation": "I am going to school now.",
+      "options": [
+        "에",
+        "에서",
+        "을",
+        "를"
+      ],
+      "answer": "에",
+      "explanation": "‘가다’ (to go) indicates destination/direction, so use ‘에’ (학교에 가요).",
+      "id": "0e41b694f76c",
+      "group": "0e41b694f76c",
+      "priority": 3
+    },
+    {
+      "type": "particleCloze",
+      "prompt": "‘에’와 ‘에서’ 중 알맞은 조사를 고르세요. (Choose between 에 and 에서)",
+      "sentenceBefore": "민수 씨는 도서관",
+      "sentenceAfter": " 한국어를 공부해요.",
+      "translation": "Minsu studies Korean at the library.",
+      "options": [
+        "에",
+        "에서",
+        "가",
+        "를"
+      ],
+      "answer": "에서",
+      "explanation": "‘공부하다’ is an active action taking place at the library, so use ‘에서’ (도서관에서 공부해요).",
+      "id": "4a843b9c6f9d",
+      "group": "4a843b9c6f9d",
+      "priority": 3
+    },
+    {
+      "type": "particleCloze",
+      "prompt": "‘에’와 ‘에서’ 중 알맞은 조사를 고르세요. (Choose between 에 and 에서)",
+      "sentenceBefore": "어머니는 지금 집",
+      "sentenceAfter": " 계세요.",
+      "translation": "My mother is at home right now.",
+      "options": [
+        "에",
+        "에서",
+        "을",
+        "이"
+      ],
+      "answer": "에",
+      "explanation": "Static existence verbs (‘있다 / 계시다’) take ‘에’ to mark where someone exists (집에 계세요).",
+      "id": "6390894fd527",
+      "group": "6390894fd527",
+      "priority": 3
+    },
+    {
+      "type": "particleCloze",
+      "prompt": "빈칸에 알맞은 조사를 고르세요. (Choose the right particle)",
+      "sentenceBefore": "우리는 공원",
+      "sentenceAfter": " 운동하고 이야기를 해요.",
+      "translation": "We exercise and chat at the park.",
+      "options": [
+        "에",
+        "에서",
+        "를",
+        "가"
+      ],
+      "answer": "에서",
+      "explanation": "Exercising and talking are actions happening at the park, so use ‘에서’ (공원에서).",
+      "id": "f2a92e15e4a7",
+      "group": "f2a92e15e4a7",
+      "priority": 3
+    },
+    {
+      "type": "qaInput",
+      "mode": "ask",
+      "prompt": "주어진 대답을 보고 알맞은 질문을 쓰세요. (Write a question based on the answer)",
+      "givenText": "도서관에서 공부하고 카페에서 커피를 마셔요.",
+      "givenTranslation": "I study at the library and drink coffee at a cafe.",
+      "hint": "Ask where they study or what they do today.",
+      "acceptedAnswers": [
+        "어디에서 공부해요?",
+        "오늘 뭐 해요?",
+        "주말에 뭐 해요?",
+        "어디에서 공부하고 뭐 해요?",
+        "보통 주말에 뭐 해요?"
+      ],
+      "chips": [
+        "어디에서",
+        "공부해요?",
+        "오늘",
+        "뭐",
+        "해요?",
+        "주말에",
+        "가세요?"
+      ],
+      "explanation": "Answers listing activities and locations match questions like ‘오늘 뭐 해요?’ or ‘어디에서 공부해요?’.",
+      "id": "3a2a7f2046d1",
+      "group": "3a2a7f2046d1",
+      "priority": 3
+    },
+    {
+      "type": "qaInput",
+      "mode": "answer",
+      "prompt": "질문을 읽고 ‘-고’를 사용해 대답해 보세요. (Answer using the -고 connector)",
+      "givenText": "보통 학교 수업 후에 뭐 해요?",
+      "givenTranslation": "What do you usually do after school class?",
+      "hint": "Combine two actions with ‘-고’, e.g. 밥을 먹고 도서관에서 공부해요.",
+      "acceptedAnswers": [
+        "밥을 먹고 도서관에서 공부해요.",
+        "밥을 먹고 공부해요.",
+        "친구를 만나고 커피를 마셔요.",
+        "운동하고 집에서 쉬어요.",
+        "집에 가고 쉬어요.",
+        "도서관에서 공부하고 집에 가요."
+      ],
+      "chips": [
+        "밥을",
+        "먹고",
+        "도서관에서",
+        "공부해요.",
+        "친구를",
+        "만나고",
+        "커피를",
+        "마셔요.",
+        "쉬어요."
+      ],
+      "explanation": "Attach ‘-고’ to the first verb stem (먹고, 만나고, 운동하고, 공부하고) to connect two actions in sequence.",
+      "id": "c88ad35266f2",
+      "group": "c88ad35266f2",
+      "priority": 3
+    },
+    {
+      "type": "contextCloze",
+      "prompt": "문맥에 알맞은 연결 표현을 고르세요. (Choose the right phrase)",
+      "sentenceBefore": "아침에 밥을 ",
+      "sentenceAfter": " 학교에 가요.",
+      "translation": "In the morning, I eat a meal and go to school.",
+      "options": [
+        "먹고",
+        "마시고",
+        "만나고",
+        "쉬고"
+      ],
+      "answer": "먹고",
+      "explanation": "‘밥을 먹다’ + ‘-고’ → ‘밥을 먹고’ (eat a meal and...).",
+      "id": "82841e876fdb",
+      "group": "82841e876fdb",
+      "priority": 3
+    },
+    {
+      "type": "contextCloze",
+      "prompt": "문맥에 알맞은 장소를 고르세요. (Choose the right place)",
+      "sentenceBefore": "날씨가 좋아서 ",
+      "sentenceAfter": "에서 산책하고 운동해요.",
+      "translation": "The weather is nice, so I take a walk and exercise at the park.",
+      "options": [
+        "공원",
+        "도서관",
+        "교실",
+        "병원"
+      ],
+      "answer": "공원",
+      "explanation": "Taking a walk (산책하다) and exercising outdoors fits ‘공원’ (park).",
+      "id": "0b3c9ac629b8",
+      "group": "0b3c9ac629b8",
+      "priority": 3
+    },
+    {
+      "type": "dialogueOrder",
+      "prompt": "자연스러운 일상 대화가 되도록 4개의 문장을 순서대로 배열하세요. (Order the 4 dialogue lines logically)",
+      "context": "A와 B가 학교 앞에서 만나 오늘 계획을 이야기합니다. (A and B meet in front of school and talk about today's plan.)",
+      "lines": [
+        {
+          "id": "d1-1",
+          "speaker": "민수",
+          "text": "수진 씨, 지금 어디에 가요?",
+          "translation": "Sujin, where are you going now?"
+        },
+        {
+          "id": "d1-2",
+          "speaker": "수진",
+          "text": "도서관에 가요. 도서관에서 한국어를 공부해요.",
+          "translation": "I'm going to the library. I study Korean at the library."
+        },
+        {
+          "id": "d1-3",
+          "speaker": "민수",
+          "text": "공부하고 나서 뭐 해요?",
+          "translation": "What do you do after studying?"
+        },
+        {
+          "id": "d1-4",
+          "speaker": "수진",
+          "text": "카페에서 친구를 만나고 커피를 마셔요.",
+          "translation": "I meet a friend at a cafe and drink coffee."
+        }
+      ],
+      "explanation": "1) Ask where Sujin is going (에 가요) → 2) Reply with destination & action (도서관에 가요 / 도서관에서 공부해요) → 3) Ask what's next (공부하고 나서) → 4) Answer with -고 plan.",
+      "id": "4f1bd3402417",
+      "group": "4f1bd3402417",
+      "priority": 3
+    },
+    {
+      "type": "dialogueOrder",
+      "prompt": "주말 일과 대화를 순서대로 배열하세요. (Order the weekend routine dialogue)",
+      "context": "지훈과 유나가 주말에 무엇을 했는지 묻고 답합니다. (Jihoon and Yuna talk about weekend activities.)",
+      "lines": [
+        {
+          "id": "d2-1",
+          "speaker": "지훈",
+          "text": "유나 씨, 주말에 보통 뭐 해요?",
+          "translation": "Yuna, what do you usually do on weekends?"
+        },
+        {
+          "id": "d2-2",
+          "speaker": "유나",
+          "text": "저는 공원에서 운동하고 집에서 쉬어요.",
+          "translation": "I exercise at the park and rest at home."
+        },
+        {
+          "id": "d2-3",
+          "speaker": "지훈",
+          "text": "우와, 부지런하네요! 친구는 안 만나요?",
+          "translation": "Wow, you're diligent! Don't you meet friends?"
+        },
+        {
+          "id": "d2-4",
+          "speaker": "유나",
+          "text": "일요일 오후에 식당에서 친구를 만나고 밥을 먹어요.",
+          "translation": "On Sunday afternoon I meet a friend at a restaurant and eat."
+        }
+      ],
+      "explanation": "1) General question about weekends → 2) Routine with 에서 + -고 → 3) Follow-up about friends → 4) Sunday afternoon plan.",
+      "id": "838a8cbc1846",
+      "group": "838a8cbc1846",
+      "priority": 3
+    }
+  ]
+}

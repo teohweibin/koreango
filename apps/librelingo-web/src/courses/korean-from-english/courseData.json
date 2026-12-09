@@ -1,0 +1,125 @@
+{
+  "languageName": "SNU Korean 1A (Chapter 4 & 5)",
+  "languageCode": "ko",
+  "uiLanguage": "en",
+  "specialCharacters": [
+    "을",
+    "를",
+    "이",
+    "가",
+    "에",
+    "에서",
+    "고",
+    "요",
+    "한",
+    "두",
+    "세",
+    "네",
+    "?",
+    "."
+  ],
+  "repositoryURL": "https://github.com/LibreLingo/LibreLingo/",
+  "license": {
+    "name": {
+      "short": "CC BY-SA 4.0",
+      "full": "Attribution-ShareAlike 4.0 International"
+    },
+    "link": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "modules": [
+    {
+      "title": "Chapter 4: Everyday Life (일상생활)",
+      "skills": [
+        {
+          "introduction": "4-1-daily-actions-particles.md",
+          "summary": [
+            "공부하다",
+            "밥을 먹다",
+            "커피를 마시다",
+            "운동하다",
+            "쉬다",
+            "친구를 만나다",
+            "저는 한국어를 공부해요",
+            "저는 밥을 먹어요",
+            "민수 씨가 커피를 마셔요",
+            "저는 오늘 운동해요",
+            "주말에 집에서 쉬어요",
+            "저는 친구를 만나요"
+          ],
+          "practiceHref": "4-1-daily-actions-particles",
+          "id": "109d1bf81810",
+          "title": "4.1 Daily Actions & Particles",
+          "levels": 3
+        },
+        {
+          "introduction": "4-2-places-connectors.md",
+          "summary": [
+            "학교",
+            "도서관",
+            "카페",
+            "공원",
+            "집에 있어요",
+            "학교에 가요",
+            "저는 도서관에서 공부해요",
+            "친구가 집에 있어요",
+            "밥을 먹고 커피를 마셔요",
+            "공원에서 운동하고 집에서 쉬어요",
+            "카페에서 친구를 만나요",
+            "도서관에서 공부하고 학교에 가요"
+          ],
+          "practiceHref": "4-2-places-connectors",
+          "id": "9ee8af5a80b1",
+          "title": "4.2 Places & Connectors",
+          "levels": 3
+        }
+      ]
+    },
+    {
+      "title": "Chapter 5: Restaurant (식당에서)",
+      "skills": [
+        {
+          "introduction": "5-1-numbers-ordering.md",
+          "summary": [
+            "한 잔",
+            "두 병",
+            "세 그릇",
+            "네 개",
+            "두 명",
+            "세 분",
+            "뭐 드릴까요?",
+            "몇 분이세요?",
+            "커피 한 잔 주세요",
+            "물 두 병 주세요",
+            "비빔밥 세 그릇 주세요",
+            "만두 네 개 주세요"
+          ],
+          "practiceHref": "5-1-numbers-ordering",
+          "id": "fe5e69e45f07",
+          "title": "5.1 Numbers & Ordering",
+          "levels": 3
+        },
+        {
+          "introduction": "5-2-tastes-boss-essay.md",
+          "summary": [
+            "맛있다",
+            "맵다",
+            "달다",
+            "짜다",
+            "불고기",
+            "김치찌개",
+            "불고기가 맛있어요",
+            "김치찌개가 아주 매워요",
+            "이 케이크가 달아요",
+            "국물이 조금 짜요",
+            "저는 매운 음식을 잘 먹어요",
+            "학교 앞 식당에서 불고기가 유명해요"
+          ],
+          "practiceHref": "5-2-tastes-boss-essay",
+          "id": "9afb58d270da",
+          "title": "5.2 Tastes & Boss Essay",
+          "levels": 3
+        }
+      ]
+    }
+  ]
+}

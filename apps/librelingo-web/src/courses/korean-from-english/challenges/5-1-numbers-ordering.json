@@ -1,0 +1,1150 @@
+{
+  "id": "fe5e69e45f07",
+  "levels": 3,
+  "challenges": [
+    {
+      "type": "options",
+      "formInTargetLanguage": "뭐 드릴까요?",
+      "meaningInSourceLanguage": "What can I get you?",
+      "id": "9377e654cdcf",
+      "priority": 0,
+      "group": "ff13008ee3d9"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "뭐 드릴까요?",
+      "meaning": "What can I get you?",
+      "audio": "477a8f845f641e3ece7dc137932ba8fa84d23e73e3cb8a3fdc6e4f34cf8b138f",
+      "id": "3ce1023da8d8",
+      "priority": 1,
+      "group": "ff13008ee3d9"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "What",
+          "definition": "뭐"
+        },
+        {
+          "word": "can",
+          "definition": "~ㄹ까요"
+        },
+        {
+          "word": "I",
+          "definition": "저는\n제가"
+        },
+        {
+          "word": "get",
+          "definition": "드리다"
+        },
+        {
+          "word": "you?",
+          "definition": "손님께"
+        }
+      ],
+      "chips": [
+        "뭐",
+        "드릴까요",
+        "가요",
+        "몇"
+      ],
+      "solutions": [
+        [
+          "뭐",
+          "드릴까요"
+        ]
+      ],
+      "formattedSolution": "뭐 드릴까요?",
+      "id": "64ffe07c05ca",
+      "priority": 2,
+      "group": "ff13008ee3d9"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "뭐",
+          "definition": "what"
+        },
+        {
+          "word": "드릴까요?",
+          "definition": "shall I give (you)"
+        }
+      ],
+      "chips": [
+        "What",
+        "can",
+        "I",
+        "get",
+        "you",
+        "at",
+        "eat",
+        "a",
+        "am"
+      ],
+      "solutions": [
+        [
+          "What",
+          "can",
+          "I",
+          "get",
+          "you"
+        ]
+      ],
+      "formattedSolution": "What can I get you?",
+      "id": "89fc9cd5939c",
+      "priority": 2,
+      "group": "ff13008ee3d9"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "몇 분이세요?",
+      "meaningInSourceLanguage": "How many people?",
+      "id": "8aba283bff07",
+      "priority": 0,
+      "group": "fe7b7b88c849"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "몇 분이세요?",
+      "meaning": "How many people?",
+      "audio": "92c4d6c91643ad627614bd58f6569fc8042c81aa3489a25f06dbc69e3986c618",
+      "id": "7012c8ab7996",
+      "priority": 1,
+      "group": "fe7b7b88c849"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "How",
+          "definition": "몇"
+        },
+        {
+          "word": "many",
+          "definition": "몇"
+        },
+        {
+          "word": "people?",
+          "definition": "명"
+        }
+      ],
+      "chips": [
+        "몇",
+        "분이세요",
+        "세",
+        "이"
+      ],
+      "solutions": [
+        [
+          "몇",
+          "분이세요"
+        ]
+      ],
+      "formattedSolution": "몇 분이세요?",
+      "id": "a0cbe8bc6a47",
+      "priority": 2,
+      "group": "fe7b7b88c849"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "몇",
+          "definition": "how many"
+        },
+        {
+          "word": "분이세요?",
+          "definition": "people (honorific) are you"
+        }
+      ],
+      "chips": [
+        "How",
+        "many",
+        "people",
+        "on",
+        "one"
+      ],
+      "solutions": [
+        [
+          "How",
+          "many",
+          "people"
+        ]
+      ],
+      "formattedSolution": "How many people?",
+      "id": "861a9d37b5c2",
+      "priority": 2,
+      "group": "fe7b7b88c849"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "커피 한 잔 주세요",
+      "meaningInSourceLanguage": "Please give me one cup of coffee",
+      "id": "b2135e7e8afb",
+      "priority": 0,
+      "group": "ca42f64db539"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "커피 한 잔 주세요",
+      "meaning": "Please give me one cup of coffee",
+      "audio": "26acf58e85e348e27f0b1236c9d664eb75d75daf4b22c9659759beb20aee372d",
+      "id": "4e7069398582",
+      "priority": 1,
+      "group": "ca42f64db539"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "Please",
+          "definition": "주세요"
+        },
+        {
+          "word": "give",
+          "definition": "주세요"
+        },
+        {
+          "word": "me",
+          "definition": "저에게"
+        },
+        {
+          "word": "one",
+          "definition": "한"
+        },
+        {
+          "word": "cup",
+          "definition": "잔"
+        },
+        {
+          "word": "of",
+          "definition": "의"
+        },
+        {
+          "word": "coffee",
+          "definition": "커피"
+        }
+      ],
+      "chips": [
+        "커피",
+        "한",
+        "잔",
+        "주세요",
+        "세",
+        "뭐",
+        "몇"
+      ],
+      "solutions": [
+        [
+          "커피",
+          "한",
+          "잔",
+          "주세요"
+        ]
+      ],
+      "formattedSolution": "커피 한 잔 주세요",
+      "id": "3b9bfa10eea0",
+      "priority": 2,
+      "group": "ca42f64db539"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "커피",
+          "definition": "coffee"
+        },
+        {
+          "word": "한",
+          "definition": "one (before counter)"
+        },
+        {
+          "word": "잔",
+          "definition": "cup (counter)"
+        },
+        {
+          "word": "주세요",
+          "definition": "please give"
+        }
+      ],
+      "chips": [
+        "Please",
+        "give",
+        "me",
+        "one",
+        "cup",
+        "of",
+        "coffee",
+        "on",
+        "cafe",
+        "home",
+        "the",
+        "is",
+        "go"
+      ],
+      "solutions": [
+        [
+          "Please",
+          "give",
+          "me",
+          "one",
+          "cup",
+          "of",
+          "coffee"
+        ]
+      ],
+      "formattedSolution": "Please give me one cup of coffee",
+      "id": "cf528cfec8dc",
+      "priority": 2,
+      "group": "ca42f64db539"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "물 두 병 주세요",
+      "meaningInSourceLanguage": "Please give me two bottles of water",
+      "id": "41a9c1ce0570",
+      "priority": 0,
+      "group": "94d850adcd0b"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "물 두 병 주세요",
+      "meaning": "Please give me two bottles of water",
+      "audio": "f8530ea82ae890d541ebc840555e2b2999310e2e0026c68b373cd757cd51d400",
+      "id": "fa25d9b88642",
+      "priority": 1,
+      "group": "94d850adcd0b"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "Please",
+          "definition": "주세요"
+        },
+        {
+          "word": "give",
+          "definition": "주세요"
+        },
+        {
+          "word": "me",
+          "definition": "저에게"
+        },
+        {
+          "word": "two",
+          "definition": "두"
+        },
+        {
+          "word": "bottles",
+          "definition": "병"
+        },
+        {
+          "word": "of",
+          "definition": "의"
+        },
+        {
+          "word": "water",
+          "definition": "물"
+        }
+      ],
+      "chips": [
+        "물",
+        "두",
+        "병",
+        "주세요",
+        "세",
+        "뭐",
+        "몇"
+      ],
+      "solutions": [
+        [
+          "물",
+          "두",
+          "병",
+          "주세요"
+        ]
+      ],
+      "formattedSolution": "물 두 병 주세요",
+      "id": "5aa214c32576",
+      "priority": 2,
+      "group": "94d850adcd0b"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "물",
+          "definition": "water"
+        },
+        {
+          "word": "두",
+          "definition": "two (before counter)"
+        },
+        {
+          "word": "병",
+          "definition": "bottle (counter)"
+        },
+        {
+          "word": "주세요",
+          "definition": "please give"
+        }
+      ],
+      "chips": [
+        "Please",
+        "give",
+        "me",
+        "two",
+        "bottles",
+        "of",
+        "water",
+        "the",
+        "one",
+        "at",
+        "to",
+        "eat",
+        "home"
+      ],
+      "solutions": [
+        [
+          "Please",
+          "give",
+          "me",
+          "two",
+          "bottles",
+          "of",
+          "water"
+        ]
+      ],
+      "formattedSolution": "Please give me two bottles of water",
+      "id": "51e31928f897",
+      "priority": 2,
+      "group": "94d850adcd0b"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "비빔밥 세 그릇 주세요",
+      "meaningInSourceLanguage": "Please give me three bowls of bibimbap",
+      "id": "fd6b9d13a3df",
+      "priority": 0,
+      "group": "25eb00043c4a"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "비빔밥 세 그릇 주세요",
+      "meaning": "Please give me three bowls of bibimbap",
+      "audio": "471149ac282ad6e70f8f9d6462aa92f779cf820b7ff08064b835976b2cd8bf52",
+      "id": "e6e87a3cf39b",
+      "priority": 1,
+      "group": "25eb00043c4a"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "Please",
+          "definition": "주세요"
+        },
+        {
+          "word": "give",
+          "definition": "주세요"
+        },
+        {
+          "word": "me",
+          "definition": "저에게"
+        },
+        {
+          "word": "three",
+          "definition": "세"
+        },
+        {
+          "word": "bowls",
+          "definition": "그릇"
+        },
+        {
+          "word": "of",
+          "definition": "의"
+        },
+        {
+          "word": "bibimbap",
+          "definition": "비빔밥"
+        }
+      ],
+      "chips": [
+        "비빔밥",
+        "세",
+        "그릇",
+        "주세요",
+        "가요",
+        "뭐",
+        "몇"
+      ],
+      "solutions": [
+        [
+          "비빔밥",
+          "세",
+          "그릇",
+          "주세요"
+        ]
+      ],
+      "formattedSolution": "비빔밥 세 그릇 주세요",
+      "id": "55132fa8f27e",
+      "priority": 2,
+      "group": "25eb00043c4a"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "비빔밥",
+          "definition": "bibimbap"
+        },
+        {
+          "word": "세",
+          "definition": "three (before counter)"
+        },
+        {
+          "word": "그릇",
+          "definition": "bowl (counter)"
+        },
+        {
+          "word": "주세요",
+          "definition": "please give"
+        }
+      ],
+      "chips": [
+        "Please",
+        "give",
+        "me",
+        "three",
+        "bowls",
+        "of",
+        "bibimbap",
+        "home",
+        "the",
+        "is",
+        "one",
+        "meal",
+        "am"
+      ],
+      "solutions": [
+        [
+          "Please",
+          "give",
+          "me",
+          "three",
+          "bowls",
+          "of",
+          "bibimbap"
+        ]
+      ],
+      "formattedSolution": "Please give me three bowls of bibimbap",
+      "id": "2ceec5ec5b95",
+      "priority": 2,
+      "group": "25eb00043c4a"
+    },
+    {
+      "type": "options",
+      "formInTargetLanguage": "만두 네 개 주세요",
+      "meaningInSourceLanguage": "Please give me four dumplings",
+      "id": "499bb42392df",
+      "priority": 0,
+      "group": "cc3bf29d98ca"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "만두 네 개 주세요",
+      "meaning": "Please give me four dumplings",
+      "audio": "7821d118c3de57f81fb631f0b429508e2c706785ee961be2030a50bec6be01ab",
+      "id": "155b587a4395",
+      "priority": 1,
+      "group": "cc3bf29d98ca"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": false,
+      "phrase": [
+        {
+          "word": "Please",
+          "definition": "주세요"
+        },
+        {
+          "word": "give",
+          "definition": "주세요"
+        },
+        {
+          "word": "me",
+          "definition": "저에게"
+        },
+        {
+          "word": "four",
+          "definition": "네"
+        },
+        {
+          "word": "dumplings",
+          "definition": "만두"
+        }
+      ],
+      "chips": [
+        "만두",
+        "네",
+        "개",
+        "주세요",
+        "두",
+        "세",
+        "뭐"
+      ],
+      "solutions": [
+        [
+          "만두",
+          "네",
+          "개",
+          "주세요"
+        ]
+      ],
+      "formattedSolution": "만두 네 개 주세요",
+      "id": "616790d031ff",
+      "priority": 2,
+      "group": "cc3bf29d98ca"
+    },
+    {
+      "type": "chips",
+      "translatesToSourceLanguage": true,
+      "phrase": [
+        {
+          "word": "만두",
+          "definition": "dumpling(s)"
+        },
+        {
+          "word": "네",
+          "definition": "four (before counter)"
+        },
+        {
+          "word": "개",
+          "definition": "item (counter)"
+        },
+        {
+          "word": "주세요",
+          "definition": "please give"
+        }
+      ],
+      "chips": [
+        "Please",
+        "give",
+        "me",
+        "four",
+        "dumplings",
+        "home",
+        "is",
+        "one",
+        "meal"
+      ],
+      "solutions": [
+        [
+          "Please",
+          "give",
+          "me",
+          "four",
+          "dumplings"
+        ]
+      ],
+      "formattedSolution": "Please give me four dumplings",
+      "id": "e618e13769de",
+      "priority": 2,
+      "group": "cc3bf29d98ca"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "한 잔",
+      "meaningInSourceLanguage": "one cup",
+      "id": "6b3cb6d7815f",
+      "priority": 0,
+      "group": "b18d03848684"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "한 잔"
+      ],
+      "phrase": [
+        {
+          "word": "one",
+          "definition": "한"
+        },
+        {
+          "word": "cup",
+          "definition": "잔"
+        }
+      ],
+      "id": "44889b11b55e",
+      "priority": 1,
+      "group": "b18d03848684"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "한 잔",
+      "meaning": "one cup",
+      "audio": "c91aab45ca1a4b5f86c8b1d8d369d5cb693133756eeae73bfc1ad0a15fc1f4a6",
+      "id": "3fdabd5146ee",
+      "priority": 1,
+      "group": "b18d03848684"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "두 병",
+      "meaningInSourceLanguage": "two bottles",
+      "id": "ea7adf0d8081",
+      "priority": 0,
+      "group": "d4139f1e8622"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "두 병"
+      ],
+      "phrase": [
+        {
+          "word": "two",
+          "definition": "두"
+        },
+        {
+          "word": "bottles",
+          "definition": "병"
+        }
+      ],
+      "id": "2c74f192f132",
+      "priority": 1,
+      "group": "d4139f1e8622"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "두 병",
+      "meaning": "two bottles",
+      "audio": "71e429f120885dd25905f9b1e8e18df5900b4d0e64ae7521d4303b0b1c1d65c6",
+      "id": "088bd47e32b6",
+      "priority": 1,
+      "group": "d4139f1e8622"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "세 그릇",
+      "meaningInSourceLanguage": "three bowls",
+      "id": "298c8883c07e",
+      "priority": 0,
+      "group": "1271a7817813"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "세 그릇"
+      ],
+      "phrase": [
+        {
+          "word": "three",
+          "definition": "세"
+        },
+        {
+          "word": "bowls",
+          "definition": "그릇"
+        }
+      ],
+      "id": "0a5849123c7c",
+      "priority": 1,
+      "group": "1271a7817813"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "세 그릇",
+      "meaning": "three bowls",
+      "audio": "7488410b27e20cd9ef9fe826b36469d4fe68cc20ef9bd63ea109f320e6bb017f",
+      "id": "95e35c903982",
+      "priority": 1,
+      "group": "1271a7817813"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "네 개",
+      "meaningInSourceLanguage": "four items",
+      "id": "18f48c57ff67",
+      "priority": 0,
+      "group": "99e07cc16566"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "네 개"
+      ],
+      "phrase": [
+        {
+          "word": "four",
+          "definition": "네"
+        },
+        {
+          "word": "items",
+          "definition": "개"
+        }
+      ],
+      "id": "0a97c93cdf4e",
+      "priority": 1,
+      "group": "99e07cc16566"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "네 개",
+      "meaning": "four items",
+      "audio": "88027fd966036cf779f6409ab575ef0c21e321c889e5e63017e051b05179ca1e",
+      "id": "941b60b5212e",
+      "priority": 1,
+      "group": "99e07cc16566"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "두 명",
+      "meaningInSourceLanguage": "two people",
+      "id": "47f10e2a0ca5",
+      "priority": 0,
+      "group": "c9a454d19ee9"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "두 명"
+      ],
+      "phrase": [
+        {
+          "word": "two",
+          "definition": "두"
+        },
+        {
+          "word": "people",
+          "definition": "명"
+        }
+      ],
+      "id": "baaa77c89c54",
+      "priority": 1,
+      "group": "c9a454d19ee9"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "두 명",
+      "meaning": "two people",
+      "audio": "b0a67e212b9ab32a3b1df7cdbf51bab079087d95a210edc8faadabc332ba5860",
+      "id": "a4c37ea9305f",
+      "priority": 1,
+      "group": "c9a454d19ee9"
+    },
+    {
+      "type": "cards",
+      "pictures": null,
+      "formInTargetLanguage": "세 분",
+      "meaningInSourceLanguage": "three guests",
+      "id": "9c67dadaaa0c",
+      "priority": 0,
+      "group": "3ba84c102038"
+    },
+    {
+      "type": "shortInput",
+      "pictures": null,
+      "formInTargetLanguage": [
+        "세 분"
+      ],
+      "phrase": [
+        {
+          "word": "three",
+          "definition": "세"
+        },
+        {
+          "word": "guests",
+          "definition": "분"
+        }
+      ],
+      "id": "52dab8683e16",
+      "priority": 1,
+      "group": "3ba84c102038"
+    },
+    {
+      "type": "listeningExercise",
+      "answer": "세 분",
+      "meaning": "three guests",
+      "audio": "691a027829687f3fad32e8582b7ff3b3f763d21c94617dcc8c30ba1a8025d3a2",
+      "id": "0ab8378fac4c",
+      "priority": 1,
+      "group": "3ba84c102038"
+    },
+    {
+      "type": "contextCloze",
+      "prompt": "고유어 수사와 알맞은 단위 명사를 고르세요. (Choose the right number + counter)",
+      "sentenceBefore": "따뜻한 녹차 ",
+      "sentenceAfter": " 주세요.",
+      "translation": "Please give me one cup of warm green tea.",
+      "options": [
+        "한 잔",
+        "하나 잔",
+        "한 병",
+        "한 그릇"
+      ],
+      "answer": "한 잔",
+      "explanation": "‘하나’ contracts to ‘한’ before a counter, and cups of tea/coffee use the counter ‘잔’ → ‘한 잔’.",
+      "id": "50be74e8c80e",
+      "group": "50be74e8c80e",
+      "priority": 3
+    },
+    {
+      "type": "contextCloze",
+      "prompt": "고유어 수사와 알맞은 단위 명사를 고르세요. (Choose the right number + counter)",
+      "sentenceBefore": "여기 김치찌개 ",
+      "sentenceAfter": " 하고 공기밥 두 개 주세요.",
+      "translation": "Here, please give us two bowls of kimchi stew and two bowls of rice.",
+      "options": [
+        "두 그릇",
+        "둘 그릇",
+        "두 병",
+        "두 잔"
+      ],
+      "answer": "두 그릇",
+      "explanation": "‘둘’ contracts to ‘두’, and bowls of soup/stew/noodles use ‘그릇’ → ‘두 그릇’.",
+      "id": "288823be9cc4",
+      "group": "288823be9cc4",
+      "priority": 3
+    },
+    {
+      "type": "contextCloze",
+      "prompt": "고유어 수사와 알맞은 단위 명사를 고르세요. (Choose the right number + counter)",
+      "sentenceBefore": "시원한 콜라 ",
+      "sentenceAfter": " 주세요.",
+      "translation": "Please give me three bottles of cold cola.",
+      "options": [
+        "세 병",
+        "셋 병",
+        "세 그릇",
+        "세 명"
+      ],
+      "answer": "세 병",
+      "explanation": "‘셋’ contracts to ‘세’ before counters, and bottled drinks take ‘병’ → ‘세 병’.",
+      "id": "afe50703f8d7",
+      "group": "afe50703f8d7",
+      "priority": 3
+    },
+    {
+      "type": "contextCloze",
+      "prompt": "고유어 수사와 알맞은 단위 명사를 고르세요. (Choose the right number + counter)",
+      "sentenceBefore": "군만두 ",
+      "sentenceAfter": " 포장해 주세요.",
+      "translation": "Please pack four fried dumplings to go.",
+      "options": [
+        "네 개",
+        "넷 개",
+        "네 병",
+        "네 분"
+      ],
+      "answer": "네 개",
+      "explanation": "‘넷’ contracts to ‘네’ before counters, and individual food items take ‘개’ → ‘네 개’.",
+      "id": "be4a2696767c",
+      "group": "be4a2696767c",
+      "priority": 3
+    },
+    {
+      "type": "contextCloze",
+      "prompt": "손님 수를 세는 정중한 표현을 고르세요. (Choose the polite counter for guests)",
+      "sentenceBefore": "어서 오세요! 모두 ",
+      "sentenceAfter": "이세요?",
+      "translation": "Welcome! How many people are in your party?",
+      "options": [
+        "몇 분",
+        "몇 개",
+        "몇 잔",
+        "몇 그릇"
+      ],
+      "answer": "몇 분",
+      "explanation": "Restaurant staff politely count guests using ‘분’ (‘몇 분이세요?’), while customers reply with ‘명’ (‘세 명이에요’).",
+      "id": "d5c7e990360b",
+      "group": "d5c7e990360b",
+      "priority": 3
+    },
+    {
+      "type": "particleCloze",
+      "prompt": "빈칸에 알맞은 조사를 고르세요. (Choose the right particle)",
+      "sentenceBefore": "저는 식당",
+      "sentenceAfter": " 비빔밥을 시켰어요.",
+      "translation": "I ordered bibimbap at the restaurant.",
+      "options": [
+        "에서",
+        "에",
+        "을",
+        "가"
+      ],
+      "answer": "에서",
+      "explanation": "Ordering food is an action performed at the restaurant, so use ‘에서’ (식당에서).",
+      "id": "5c961fcc5c73",
+      "group": "5c961fcc5c73",
+      "priority": 3
+    },
+    {
+      "type": "particleCloze",
+      "prompt": "빈칸에 알맞은 조사를 고르세요. (Choose the right particle)",
+      "sentenceBefore": "아이스 아메리카노",
+      "sentenceAfter": " 두 잔 주세요.",
+      "translation": "Please give me two iced Americanos.",
+      "options": [
+        "(없음 / 를)",
+        "에",
+        "에서",
+        "이"
+      ],
+      "answer": "(없음 / 를)",
+      "explanation": "When ordering with ‘주세요’, nouns directly before a number+counter either have no particle or take ‘를’ (e.g. 커피 두 잔 주세요 / 커피를 두 잔 주세요).",
+      "id": "d7d25f3569cb",
+      "group": "d7d25f3569cb",
+      "priority": 3
+    },
+    {
+      "type": "qaInput",
+      "mode": "ask",
+      "prompt": "점원의 대답이 나올 수 있는 손님의 질문을 쓰세요. (Write the customer's question for this waiter's answer)",
+      "givenText": "네, 비빔밥이 아주 맛있어요.",
+      "givenTranslation": "Yes, the bibimbap is very delicious.",
+      "hint": "Ask what food is delicious here or if bibimbap is good.",
+      "acceptedAnswers": [
+        "비빔밥이 맛있어요?",
+        "여기 뭐가 맛있어요?",
+        "이 식당에서 뭐가 맛있어요?",
+        "비빔밥 맛있어요?"
+      ],
+      "chips": [
+        "비빔밥이",
+        "맛있어요?",
+        "여기",
+        "뭐가",
+        "불고기가",
+        "매워요?"
+      ],
+      "explanation": "Since the answer starts with ‘네, 비빔밥이...’, the natural question is ‘비빔밥이 맛있어요?’.",
+      "id": "1b47930615d6",
+      "group": "1b47930615d6",
+      "priority": 3
+    },
+    {
+      "type": "qaInput",
+      "mode": "answer",
+      "prompt": "점원의 질문에 맞게 주문해 보세요. (Reply to the waiter's question with your order)",
+      "givenText": "어서 오세요, 손님. 뭐 드릴까요?",
+      "givenTranslation": "Welcome. What can I get for you?",
+      "hint": "Order a dish/drink with a contracted number + counter + 주세요.",
+      "acceptedAnswers": [
+        "비빔밥 한 그릇 주세요.",
+        "불고기 한 그릇 주세요.",
+        "커피 한 잔 주세요.",
+        "물 두 병 주세요.",
+        "김밥 두 개 주세요.",
+        "김치찌개 한 그릇 주세요.",
+        "비빔밥 두 그릇하고 물 한 병 주세요."
+      ],
+      "chips": [
+        "비빔밥",
+        "한",
+        "그릇",
+        "주세요.",
+        "커피",
+        "잔",
+        "물",
+        "두",
+        "병"
+      ],
+      "explanation": "Use `[Item] + [한/두/세/네] + [그릇/잔/병/개] + 주세요.` to place an order politely.",
+      "id": "d2d8370e0937",
+      "group": "d2d8370e0937",
+      "priority": 3
+    },
+    {
+      "type": "dialogueOrder",
+      "prompt": "식당에 들어가서 주문하는 대화를 순서대로 배열하세요. (Order the restaurant entrance & ordering dialogue)",
+      "context": "손님 두 명이 식당에 들어가서 음식을 주문합니다. (Two customers enter a restaurant and order.)",
+      "lines": [
+        {
+          "id": "d3-1",
+          "speaker": "점원",
+          "text": "어서 오세요! 몇 분이세요?",
+          "translation": "Welcome! How many people are there?"
+        },
+        {
+          "id": "d3-2",
+          "speaker": "손님",
+          "text": "두 명이에요. 창가 자리 있어요?",
+          "translation": "Two people. Do you have a window seat?"
+        },
+        {
+          "id": "d3-3",
+          "speaker": "점원",
+          "text": "네, 이쪽으로 오세요. 뭐 드릴까요?",
+          "translation": "Yes, come this way. What can I get for you?"
+        },
+        {
+          "id": "d3-4",
+          "speaker": "손님",
+          "text": "비빔밥 두 그릇하고 콜라 한 병 주세요.",
+          "translation": "Please give us two bowls of bibimbap and one bottle of cola."
+        }
+      ],
+      "explanation": "1) Greeting & asking party size → 2) Answering ‘두 명이에요’ & asking for a seat → 3) Showing seat & asking ‘뭐 드릴까요?’ → 4) Placing the order with counters.",
+      "id": "8ad7d4555a9b",
+      "group": "8ad7d4555a9b",
+      "priority": 3
+    },
+    {
+      "type": "dialogueOrder",
+      "prompt": "카페에서 음료와 디저트를 주문하는 대화를 배열하세요. (Order the cafe dialogue)",
+      "context": "유나가 카페에서 친구와 마실 음료를 주문합니다. (Yuna orders drinks at a cafe.)",
+      "lines": [
+        {
+          "id": "d4-1",
+          "speaker": "직원",
+          "text": "안녕하세요. 주문하시겠어요?",
+          "translation": "Hello. Would you like to order?"
+        },
+        {
+          "id": "d4-2",
+          "speaker": "유나",
+          "text": "네, 아이스 아메리카노 두 잔 주세요.",
+          "translation": "Yes, two iced Americanos please."
+        },
+        {
+          "id": "d4-3",
+          "speaker": "직원",
+          "text": "드시고 가세요, 포장해 드릴까요?",
+          "translation": "Is it for here or to go?"
+        },
+        {
+          "id": "d4-4",
+          "speaker": "유나",
+          "text": "여기에서 먹고 갈게요. 물 한 잔도 주세요.",
+          "translation": "We'll have it here. Please also give us a cup of water."
+        }
+      ],
+      "explanation": "1) Staff asks if ready to order → 2) Customer orders drinks with ‘두 잔’ → 3) Staff asks for here/to go → 4) Customer answers ‘여기에서’ and adds water.",
+      "id": "33cc21de0d41",
+      "group": "33cc21de0d41",
+      "priority": 3
+    }
+  ]
+}
