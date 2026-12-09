@@ -99,7 +99,7 @@ export default function KoreanCoursePath({
                     ← All Courses
                 </Link>
                 <div className="flex items-center gap-2">
-                    <span className="inline-flex items-center gap-1 rounded-full border-2 border-orange-200 bg-orange-50 px-3 py-1 text-sm font-extrabold text-orange-600">
+                    <span className="inline-flex items-center gap-1 rounded-full border-2 border-orange-200 bg-orange-50 px-3 py-1 text-sm font-extrabold text-orange-600 dark:border-[#cb4b16] dark:bg-[#073642] dark:text-[#f0955f]">
                         <Flame className="h-4 w-4 fill-current" /> Start a
                         streak
                     </span>
@@ -140,7 +140,7 @@ export default function KoreanCoursePath({
                     {nextSkill ? (
                         <Link
                             href={`${courseHref}/skills/${nextSkill.practiceHref}`}
-                            className="mt-6 inline-flex items-center gap-2 rounded-2xl border-b-4 border-[#167d78] bg-[#2aa198] px-5 py-3 text-sm font-black text-white transition hover:bg-[#3bb7ad] active:translate-y-1 active:border-b-0"
+                            className="mt-6 inline-flex items-center gap-2 rounded-2xl border-b-4 border-[#167d78] bg-[#2aa198] px-5 py-3 text-sm font-black text-white transition hover:bg-[#3bb7ad] active:translate-y-1 active:border-b-0 dark:border-[#0e4f4b] dark:bg-[#16756f] dark:hover:bg-[#12615c]"
                         >
                             <Play className="h-4 w-4 fill-current" />
                             {completedCount === skills.length

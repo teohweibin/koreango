@@ -213,14 +213,18 @@
         background-color: #073642;
     }
 
+    /* Slightly lighter than Solarized cyan so small text stays readable. */
     .dark .text-emerald-800,
-    .dark .text-emerald-700 {
-        color: #2aa198;
-    }
-
+    .dark .text-emerald-700,
     .dark .text-emerald-600,
     .dark .text-violet-600 {
-        color: #2aa198;
+        color: #35b5aa;
+    }
+
+    .dark .text-sky-800,
+    .dark .text-sky-700,
+    .dark .text-sky-600 {
+        color: #5aaee8;
     }
 
     .dark .text-yellow-300 {
