@@ -497,11 +497,11 @@ export default function ChallengeRunner({
             </div>
 
             {introductionMarkdown ? (
-                <div className="rounded-2xl border bg-white shadow-sm">
+                <div className="rounded-2xl border bg-white shadow-sm dark:border-[#586e75] dark:bg-[#073642]">
                     <button
                         type="button"
                         onClick={() => setShowGrammar((value) => !value)}
-                        className="flex w-full items-center justify-between px-4 py-3 text-left text-sm font-semibold text-slate-800 hover:bg-slate-50"
+                        className="flex w-full items-center justify-between px-4 py-3 text-left text-sm font-semibold text-slate-800 hover:bg-slate-50 dark:text-[#eee8d5] dark:hover:bg-[#002b36]"
                     >
                         <span className="flex items-center gap-2">
                             <BookOpen className="h-4 w-4 text-emerald-600" />
@@ -514,7 +514,7 @@ export default function ChallengeRunner({
                         )}
                     </button>
                     {showGrammar ? (
-                        <div className="border-t bg-slate-50/70 px-4 py-3 text-sm leading-relaxed text-slate-700 whitespace-pre-wrap">
+                        <div className="border-t bg-slate-50/70 px-4 py-3 text-sm leading-relaxed text-slate-700 whitespace-pre-wrap dark:border-[#586e75] dark:bg-[#002b36] dark:text-[#eee8d5]">
                             {introductionMarkdown}
                         </div>
                     ) : undefined}
