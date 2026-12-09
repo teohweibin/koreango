@@ -26,6 +26,7 @@ import ShortInputChallengeView from '@/components/challenges/short-input-challen
 import { playFeedbackSound, stopAllSpeech } from '@/lib/audio'
 import type { Challenge } from '@/lib/types'
 import { cn } from '@/lib/utils'
+import { notifyLearningStorageChange } from '@/lib/progress-storage'
 
 type Props = {
     courseId: string
@@ -215,6 +216,7 @@ export default function ChallengeRunner({
                     progressKey,
                     JSON.stringify(existing)
                 )
+                notifyLearningStorageChange(progressKey)
             } catch {
                 // ignore storage errors
             }

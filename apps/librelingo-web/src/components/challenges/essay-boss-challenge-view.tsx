@@ -14,6 +14,7 @@ import AudioPlayButton from '@/components/audio-play-button'
 import ChallengeFeedbackBanner from '@/components/challenge-feedback-banner'
 import type { EssayBossChallenge } from '@/lib/types'
 import { cn } from '@/lib/utils'
+import { notifyLearningStorageChange } from '@/lib/progress-storage'
 
 type Props = {
     challenge: EssayBossChallenge
@@ -69,6 +70,7 @@ export default function EssayBossChallengeView({
         setEssayText(value)
         if (typeof window !== 'undefined') {
             window.localStorage.setItem(storageKey, value)
+            notifyLearningStorageChange(storageKey)
         }
     }
 
