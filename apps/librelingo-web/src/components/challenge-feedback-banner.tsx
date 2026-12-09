@@ -85,9 +85,11 @@ export default function ChallengeFeedbackBanner({
                 'mt-6 rounded-xl border p-4 transition-colors',
                 correct &&
                     !isTypo &&
-                    'border-emerald-300 bg-emerald-50 text-emerald-950',
-                isTypo && 'border-amber-300 bg-amber-50 text-amber-950',
-                !correct && 'border-rose-300 bg-rose-50 text-rose-950'
+                    'border-emerald-300 bg-emerald-50 text-emerald-950 dark:border-[#2aa198] dark:bg-[#073642] dark:text-[#eee8d5]',
+                isTypo &&
+                    'border-amber-300 bg-amber-50 text-amber-950 dark:border-[#b58900] dark:bg-[#073642] dark:text-[#eee8d5]',
+                !correct &&
+                    'border-rose-300 bg-rose-50 text-rose-950 dark:border-[#dc322f] dark:bg-[#073642] dark:text-[#eee8d5]'
             )}
         >
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">

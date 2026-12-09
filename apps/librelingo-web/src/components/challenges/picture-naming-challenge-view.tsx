@@ -43,13 +43,13 @@ export default function PictureNamingChallengeView({
     return (
         <div className="space-y-5">
             <div className="space-y-1 text-center">
-                <span className="inline-block rounded-full bg-violet-100 px-3 py-0.5 text-xs font-semibold text-violet-800">
+                <span className="inline-block rounded-full bg-violet-100 px-3 py-0.5 text-xs font-semibold text-violet-800 dark:border dark:border-[#6c71c4] dark:bg-[#002b36] dark:text-[#eee8d5]">
                     题型 7 · 看图写物品名称 Picture Naming
                 </span>
-                <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
+                <h2 className="text-xl font-bold text-slate-900 dark:text-[#eee8d5] sm:text-2xl">
                     {challenge.prompt}
                 </h2>
-                <p className="text-sm text-slate-500">
+                <p className="text-sm text-slate-500 dark:text-[#93a1a1]">
                     看图后用韩语 typing 出物品或地点的名称。
                 </p>
             </div>
@@ -82,7 +82,7 @@ export default function PictureNamingChallengeView({
                         else handleSubmit()
                     }}
                     placeholder="예: 커피"
-                    className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-lg font-medium text-slate-900 shadow-sm focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-200 disabled:bg-slate-100 dark:border-[#586e75] dark:bg-[#002b36] dark:text-[#eee8d5]"
+                    className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-lg font-medium text-slate-900 shadow-sm focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-200 disabled:bg-slate-100 dark:border-[#586e75] dark:disabled:bg-[#073642] dark:bg-[#002b36] dark:text-[#eee8d5]"
                 />
                 <SpecialCharactersBar
                     characters={specialCharacters}

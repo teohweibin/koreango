@@ -202,7 +202,7 @@
     }
 
     .dark .text-slate-500 {
-        color: #839496;
+        color: #93a1a1;
     }
 
     .dark .text-slate-400 {
@@ -225,5 +225,25 @@
 
     .dark .text-yellow-300 {
         color: #b58900;
+    }
+
+    /* Buttons and chips with white text need a deeper teal to stay readable. */
+    .dark .bg-emerald-600 {
+        background-color: #16756f;
+    }
+
+    .dark .hover\:bg-emerald-700:hover,
+    .dark .hover\:bg-emerald-600:hover {
+        background-color: #12615c;
+    }
+
+    .dark .text-rose-600 {
+        color: #f0817f;
+    }
+
+    .dark .text-amber-800,
+    .dark .text-amber-700,
+    .dark .text-amber-600 {
+        color: #d6a520;
     }
 }
