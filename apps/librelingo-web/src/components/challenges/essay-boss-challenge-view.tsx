@@ -81,6 +81,15 @@ export default function EssayBossChallengeView({
         100,
         Math.round((totalChars / challenge.maxChars) * 100)
     )
+    let rangeClass = 'bg-slate-100 text-slate-700'
+    let progressClass = 'bg-sky-500'
+    if (isInTargetRange) {
+        rangeClass = 'bg-emerald-100 text-emerald-800'
+        progressClass = 'bg-emerald-500'
+    } else if (totalChars > challenge.maxChars) {
+        rangeClass = 'bg-amber-100 text-amber-800'
+        progressClass = 'bg-amber-500'
+    }
 
     const checklistResults = challenge.checklist.map((item) => {
         const autoMatched = item.keywords.some((keyword) =>
@@ -90,7 +99,9 @@ export default function EssayBossChallengeView({
         return { ...item, autoMatched, checked }
     })
 
-    const completedCount = checklistResults.filter((item) => item.checked).length
+    const completedCount = checklistResults.filter(
+        (item) => item.checked
+    ).length
 
     const handleSubmit = () => {
         if (!essayText.trim() || submitted) {
@@ -125,11 +136,7 @@ export default function EssayBossChallengeView({
                         <span
                             className={cn(
                                 'rounded-full px-2.5 py-0.5 text-xs font-bold',
-                                isInTargetRange
-                                    ? 'bg-emerald-100 text-emerald-800'
-                                    : (totalChars > challenge.maxChars
-                                      ? 'bg-amber-100 text-amber-800'
-                                      : 'bg-slate-100 text-slate-700')
+                                rangeClass
                             )}
                         >
                             {totalChars} / {challenge.minChars}–
@@ -145,11 +152,7 @@ export default function EssayBossChallengeView({
                     <div
                         className={cn(
                             'h-full transition-all duration-300',
-                            isInTargetRange
-                                ? 'bg-emerald-500'
-                                : (totalChars > challenge.maxChars
-                                  ? 'bg-amber-500'
-                                  : 'bg-sky-500')
+                            progressClass
                         )}
                         style={{ width: `${progressPercent}%` }}
                     />
@@ -208,7 +211,10 @@ export default function EssayBossChallengeView({
                 <div className="mb-2 flex items-center justify-between">
                     <h3 className="flex items-center gap-1.5 text-sm font-bold text-slate-800">
                         <Sparkles className="h-4 w-4 text-amber-500" />
-                        <span>自查清单 Checklist ({completedCount}/{checklistResults.length})</span>
+                        <span>
+                            自查清单 Checklist ({completedCount}/
+                            {checklistResults.length})
+                        </span>
                     </h3>
                     <span className="text-xs text-slate-500">
                         自动识别关键词 · 也可点击勾选

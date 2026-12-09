@@ -89,8 +89,7 @@ function buildMixedSession(challenges: Challenge[]): Challenge[] {
     const particles = challenges.filter((item) => item.type === 'particleCloze')
     const chips = challenges
         .filter(
-            (item) =>
-                item.type === 'chips' && !item.translatesToSourceLanguage
+            (item) => item.type === 'chips' && !item.translatesToSourceLanguage
         )
         .slice(0, 3)
     const contextCloze = challenges.filter(
@@ -102,9 +101,7 @@ function buildMixedSession(challenges: Challenge[]): Challenge[] {
     const qaAnswer = challenges.filter(
         (item) => item.type === 'qaInput' && item.mode === 'answer'
     )
-    const dialogues = challenges.filter(
-        (item) => item.type === 'dialogueOrder'
-    )
+    const dialogues = challenges.filter((item) => item.type === 'dialogueOrder')
     const essayBoss = challenges.filter((item) => item.type === 'essayBoss')
 
     const combined = [

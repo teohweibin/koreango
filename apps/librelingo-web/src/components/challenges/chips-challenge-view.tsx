@@ -40,7 +40,8 @@ export default function ChipsChallengeView({
         [challenge.chips, challenge.id]
     )
 
-    const [availableChips, setAvailableChips] = useState<ChipItem[]>(initialPool)
+    const [availableChips, setAvailableChips] =
+        useState<ChipItem[]>(initialPool)
     const [selectedChips, setSelectedChips] = useState<ChipItem[]>([])
     const [submitted, setSubmitted] = useState(false)
     const [correct, setCorrect] = useState<boolean | undefined>()
@@ -84,7 +85,8 @@ export default function ChipsChallengeView({
             selectedChips.map((chip) => chip.label).join(' ')
         )
         const isCorrect = challenge.solutions.some(
-            (solution) => normalizeAnswerText(solution.join(' ')) === userSentence
+            (solution) =>
+                normalizeAnswerText(solution.join(' ')) === userSentence
         )
         setCorrect(isCorrect)
         setSubmitted(true)

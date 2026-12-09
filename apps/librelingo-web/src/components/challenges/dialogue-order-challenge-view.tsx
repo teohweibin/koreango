@@ -18,10 +18,7 @@ type Props = {
     onSkip: () => void
 }
 
-function getShuffledOrder(
-    lines: DialogueLine[],
-    seed: string
-): DialogueLine[] {
+function getShuffledOrder(lines: DialogueLine[], seed: string): DialogueLine[] {
     if (lines.length <= 1) {
         return lines
     }
@@ -47,7 +44,8 @@ export default function DialogueOrderChallengeView({
         [challenge.id, challenge.lines]
     )
 
-    const [orderedLines, setOrderedLines] = useState<DialogueLine[]>(initialLines)
+    const [orderedLines, setOrderedLines] =
+        useState<DialogueLine[]>(initialLines)
     const [submitted, setSubmitted] = useState(false)
     const [correct, setCorrect] = useState<boolean | undefined>()
     const [showTranslations, setShowTranslations] = useState(false)
@@ -75,7 +73,9 @@ export default function DialogueOrderChallengeView({
         if (submitted) {
             return
         }
-        setOrderedLines(getShuffledOrder(challenge.lines, `${challenge.id}-reset`))
+        setOrderedLines(
+            getShuffledOrder(challenge.lines, `${challenge.id}-reset`)
+        )
     }
 
     const handleTogglePlayAll = () => {

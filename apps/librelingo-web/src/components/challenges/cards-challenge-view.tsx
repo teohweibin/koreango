@@ -48,7 +48,10 @@ export default function CardsChallengeView({
                 break
             }
         }
-        return deterministicShuffle([challenge, ...distractors], `${challenge.id}-cards`)
+        return deterministicShuffle(
+            [challenge, ...distractors],
+            `${challenge.id}-cards`
+        )
     }, [allChallenges, challenge])
 
     const handleSubmit = () => {

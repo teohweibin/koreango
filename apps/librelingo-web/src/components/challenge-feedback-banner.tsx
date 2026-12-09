@@ -57,12 +57,35 @@ export default function ChallengeFeedbackBanner({
     }
 
     const isTypo = Boolean(correct && suggestion)
+    let resultMessage = (
+        <>
+            <AlertCircle className="h-5 w-5 text-rose-600" />
+            <span>아쉬워요! Incorrect</span>
+        </>
+    )
+    if (isTypo) {
+        resultMessage = (
+            <>
+                <Info className="h-5 w-5 text-amber-600" />
+                <span>거의 맞았어요! Almost there (minor typo)</span>
+            </>
+        )
+    } else if (correct) {
+        resultMessage = (
+            <>
+                <CheckCircle2 className="h-5 w-5 text-emerald-600" />
+                <span>정답입니다! Correct!</span>
+            </>
+        )
+    }
 
     return (
         <div
             className={cn(
                 'mt-6 rounded-xl border p-4 transition-colors',
-                correct && !isTypo && 'border-emerald-300 bg-emerald-50 text-emerald-950',
+                correct &&
+                    !isTypo &&
+                    'border-emerald-300 bg-emerald-50 text-emerald-950',
                 isTypo && 'border-amber-300 bg-amber-50 text-amber-950',
                 !correct && 'border-rose-300 bg-rose-50 text-rose-950'
             )}
@@ -70,29 +93,16 @@ export default function ChallengeFeedbackBanner({
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div className="space-y-1">
                     <div className="flex items-center gap-2 font-semibold">
-                        {correct && !isTypo ? (
-                            <>
-                                <CheckCircle2 className="h-5 w-5 text-emerald-600" />
-                                <span>정답입니다! Correct!</span>
-                            </>
-                        ) : (isTypo ? (
-                            <>
-                                <Info className="h-5 w-5 text-amber-600" />
-                                <span>거의 맞았어요! Almost there (minor typo)</span>
-                            </>
-                        ) : (
-                            <>
-                                <AlertCircle className="h-5 w-5 text-rose-600" />
-                                <span>아쉬워요! Incorrect</span>
-                            </>
-                        ))}
+                        {resultMessage}
                     </div>
                     {suggestion ? (
                         <p className="text-sm font-medium">{suggestion}</p>
                     ) : undefined}
                     {!correct && correctAnswerText ? (
                         <p className="text-sm">
-                            <span className="font-semibold">정답 (Answer): </span>
+                            <span className="font-semibold">
+                                정답 (Answer):{' '}
+                            </span>
                             {correctAnswerText}
                         </p>
                     ) : undefined}

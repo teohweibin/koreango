@@ -8,7 +8,9 @@ export default function ThemeToggle() {
 
     useEffect(() => {
         const storedTheme = window.localStorage.getItem('librelingo-theme')
-        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+        const prefersDark = window.matchMedia(
+            '(prefers-color-scheme: dark)'
+        ).matches
         const dark = storedTheme ? storedTheme === 'dark' : prefersDark
         document.documentElement.classList.toggle('dark', dark)
         setIsDark(dark)
@@ -17,7 +19,10 @@ export default function ThemeToggle() {
     const toggleTheme = () => {
         const nextTheme = !isDark
         document.documentElement.classList.toggle('dark', nextTheme)
-        window.localStorage.setItem('librelingo-theme', nextTheme ? 'dark' : 'light')
+        window.localStorage.setItem(
+            'librelingo-theme',
+            nextTheme ? 'dark' : 'light'
+        )
         setIsDark(nextTheme)
     }
 
@@ -29,7 +34,11 @@ export default function ThemeToggle() {
             aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
             title={isDark ? 'Light mode' : 'Dark mode'}
         >
-            {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+            {isDark ? (
+                <Sun className="h-5 w-5" />
+            ) : (
+                <Moon className="h-5 w-5" />
+            )}
         </button>
     )
 }

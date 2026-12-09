@@ -7,7 +7,9 @@ test('has the correct content', async ({ page }) => {
 
     await expect(page).toHaveTitle('LibreLingo')
     await expect(firstCard.getByRole('heading')).toBeVisible()
-    await expect(firstCard.getByRole('link', { name: 'Learn' })).toBeVisible()
+    await expect(
+        firstCard.getByRole('link', { name: /Start quest/ })
+    ).toBeVisible()
 })
 
 test('all card buttons lead to URLs matching the pattern', async ({ page }) => {
@@ -20,7 +22,7 @@ test('all card buttons lead to URLs matching the pattern', async ({ page }) => {
     const urls = new Set()
 
     for (const card of cards) {
-        const button = card.getByRole('link', { name: 'Learn' })
+        const button = card.getByRole('link', { name: /Start quest/ })
         const url = await button.getAttribute('href')
 
         expect(url).toMatch(courseHomePagePattern)

@@ -148,7 +148,9 @@ export default function ListeningChallengeView({
                             onClick={() => setUseChipAssist((value) => !value)}
                             className="text-xs text-emerald-700"
                         >
-                            {useChipAssist ? '隐藏词块提示' : '切换/显示词块辅助'}
+                            {useChipAssist
+                                ? '隐藏词块提示'
+                                : '切换/显示词块辅助'}
                         </Button>
                     ) : undefined}
                 </div>

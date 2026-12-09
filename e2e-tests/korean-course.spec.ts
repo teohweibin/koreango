@@ -83,9 +83,7 @@ test.describe('SNU Korean 1A (Chapter 4 & 5)', () => {
             '/en/courses/ko/skills/4-1-daily-actions-particles?type=listeningExercise'
         )
         await expect(page.getByText('题型 1 · 听写 Listening')).toBeVisible()
-        await page
-            .getByRole('button', { name: /点击播放 \/ 重听/ })
-            .click()
+        await page.getByRole('button', { name: /点击播放 \/ 重听/ }).click()
 
         const spoken = await page.evaluate(
             () =>
@@ -107,7 +105,9 @@ test.describe('SNU Korean 1A (Chapter 4 & 5)', () => {
         await page.goto(
             '/en/courses/ko/skills/4-2-places-connectors?type=particleCloze'
         )
-        await expect(page.getByText('题型 2 · 助词专项 Particles')).toBeVisible()
+        await expect(
+            page.getByText('题型 2 · 助词专项 Particles')
+        ).toBeVisible()
         await page.getByRole('button', { name: '에', exact: true }).click()
         await page.getByRole('button', { name: 'Check Answer' }).click()
         await expect(page.getByText('정답입니다! Correct!')).toBeVisible()
@@ -116,7 +116,9 @@ test.describe('SNU Korean 1A (Chapter 4 & 5)', () => {
         await page.goto(
             '/en/courses/ko/skills/4-2-places-connectors?type=chips'
         )
-        await expect(page.getByText('题型 3 · 词句重组 Word Order')).toBeVisible()
+        await expect(
+            page.getByText('题型 3 · 词句重组 Word Order')
+        ).toBeVisible()
 
         // 6. Test Type 4: Write Question from Answer
         await page.goto(
@@ -159,20 +161,20 @@ test.describe('SNU Korean 1A (Chapter 4 & 5)', () => {
             page.getByText('题型 7 · 对话排序 Dialogue Ordering')
         ).toBeVisible()
         await page.getByRole('button', { name: 'Verify Order' }).click()
-        await expect(page.getByRole('button', { name: 'Continue' })).toBeVisible()
+        await expect(
+            page.getByRole('button', { name: 'Continue' })
+        ).toBeVisible()
 
         // 10. Test Type 8: Boss Essay on Mobile Viewport (390x844)
         await page.setViewportSize({ width: 390, height: 844 })
         await page.goto(
             '/en/courses/ko/skills/5-2-tastes-boss-essay?type=essayBoss'
         )
-        await expect(page.getByText('《나의 일상과 좋아하는 식당》')).toBeVisible()
-        await page
-            .getByRole('button', { name: /📖 可折叠参考范文/ })
-            .click()
-        await page
-            .getByRole('button', { name: '填入范文试读/修改' })
-            .click()
+        await expect(
+            page.getByText('《나의 일상과 좋아하는 식당》')
+        ).toBeVisible()
+        await page.getByRole('button', { name: /📖 可折叠参考范文/ }).click()
+        await page.getByRole('button', { name: '填入范文试读/修改' }).click()
         await expect(page.getByText(/141 \/ 100–150 자/)).toBeVisible()
         await page.getByRole('button', { name: '提交 Boss 作文' }).click()
         await expect(page.getByText('정답입니다! Correct!')).toBeVisible()

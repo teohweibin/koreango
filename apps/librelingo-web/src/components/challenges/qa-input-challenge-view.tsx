@@ -79,7 +79,9 @@ export default function QaInputChallengeView({
                 <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
                         <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-                            {isAskMode ? 'Given Answer (已知答句)' : 'Given Question (已知问句)'}
+                            {isAskMode
+                                ? 'Given Answer (已知答句)'
+                                : 'Given Question (已知问句)'}
                         </p>
                         <p className="mt-1 text-lg font-bold text-slate-900 sm:text-xl">
                             {challenge.givenText}
@@ -199,7 +201,9 @@ export default function QaInputChallengeView({
                 correct={correct}
                 canSubmit={Boolean(answer.trim())}
                 suggestion={suggestion}
-                correctAnswerText={challenge.acceptedAnswers.slice(0, 3).join(' / ')}
+                correctAnswerText={challenge.acceptedAnswers
+                    .slice(0, 3)
+                    .join(' / ')}
                 explanation={`${challenge.explanation} (Accepted: ${challenge.acceptedAnswers.slice(0, 3).join(' / ')})`}
                 onSubmit={handleSubmit}
                 onContinue={onContinue}

@@ -89,7 +89,7 @@ export function deterministicShuffle<T>(items: T[], seed: string): T[] {
     }
 
     const nextRandom = () => {
-        hash += 0x6D_2B_79_F5
+        hash += 1_831_565_813
         let t = Math.imul(hash ^ (hash >>> 15), 1 | hash)
         t ^= t + Math.imul(t ^ (t >>> 7), 61 | t)
         return ((t ^ (t >>> 14)) >>> 0) / 4_294_967_296

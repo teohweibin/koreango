@@ -45,8 +45,18 @@ function localAudioExists(audioId: string): boolean {
     if (!audioId) {
         return false
     }
-    const voicePath = path.join(process.cwd(), 'public', 'voice', `${audioId}.mp3`)
-    const audioPath = path.join(process.cwd(), 'public', 'audio', `${audioId}.mp3`)
+    const voicePath = path.join(
+        process.cwd(),
+        'public',
+        'voice',
+        `${audioId}.mp3`
+    )
+    const audioPath = path.join(
+        process.cwd(),
+        'public',
+        'audio',
+        `${audioId}.mp3`
+    )
     return fs.existsSync(voicePath) || fs.existsSync(audioPath)
 }
 
@@ -81,7 +91,8 @@ export async function listAvailableCourses(): Promise<Course[]> {
                 } = data
 
                 const skillsCount = modules.reduce(
-                    (total, currentModule) => total + currentModule.skills.length,
+                    (total, currentModule) =>
+                        total + currentModule.skills.length,
                     0
                 )
 

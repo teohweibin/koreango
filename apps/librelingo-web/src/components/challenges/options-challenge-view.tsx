@@ -84,10 +84,7 @@ export default function OptionsChallengeView({
                     const isSelected = selectedOption === option
                     const isAnswer = option === challenge.formInTargetLanguage
                     return (
-                        <div
-                            key={option}
-                            className="flex items-center gap-2"
-                        >
+                        <div key={option} className="flex items-center gap-2">
                             <Button
                                 type="button"
                                 variant="outline"
