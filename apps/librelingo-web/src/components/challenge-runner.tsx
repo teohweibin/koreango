@@ -186,12 +186,37 @@ export default function ChallengeRunner({
 
     const [currentIndex, setCurrentIndex] = useState(0)
     const [stats, setStats] = useState({ correct: 0, incorrect: 0, skipped: 0 })
+    const [isSessionRestored, setIsSessionRestored] = useState(false)
+    const sessionStorageKey = `librelingo-session-${courseId}-${skillSlug}-${activeFilter}`
 
     useEffect(() => {
-        setCurrentIndex(0)
-        setStats({ correct: 0, incorrect: 0, skipped: 0 })
         stopAllSpeech()
-    }, [activeFilter, sessionSeed])
+        setIsSessionRestored(false)
+        const emptyStats = { correct: 0, incorrect: 0, skipped: 0 }
+
+        if (sessionSeed > 0) {
+            window.localStorage.removeItem(sessionStorageKey)
+            setCurrentIndex(0)
+            setStats(emptyStats)
+            setIsSessionRestored(true)
+            return
+        }
+
+        try {
+            const savedSession = JSON.parse(
+                window.localStorage.getItem(sessionStorageKey) ?? '{}'
+            ) as {
+                currentIndex?: number
+                stats?: typeof emptyStats
+            }
+            setCurrentIndex(savedSession.currentIndex ?? 0)
+            setStats(savedSession.stats ?? emptyStats)
+        } catch {
+            setCurrentIndex(0)
+            setStats(emptyStats)
+        }
+        setIsSessionRestored(true)
+    }, [activeFilter, courseId, sessionSeed, sessionStorageKey, skillSlug])
 
     useEffect(() => {
         return () => {
@@ -202,6 +227,20 @@ export default function ChallengeRunner({
     const isFinished =
         activeQueue.length > 0 && currentIndex >= activeQueue.length
     const currentChallenge = activeQueue[currentIndex]
+
+    useEffect(() => {
+        if (!isSessionRestored || typeof window === 'undefined') return
+        if (isFinished) {
+            window.localStorage.removeItem(sessionStorageKey)
+            notifyLearningStorageChange(sessionStorageKey)
+            return
+        }
+        window.localStorage.setItem(
+            sessionStorageKey,
+            JSON.stringify({ currentIndex, stats })
+        )
+        notifyLearningStorageChange(sessionStorageKey)
+    }, [currentIndex, isFinished, isSessionRestored, sessionStorageKey, stats])
 
     useEffect(() => {
         if (isFinished && typeof window !== 'undefined') {

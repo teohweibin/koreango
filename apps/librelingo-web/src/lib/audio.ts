@@ -12,6 +12,18 @@ export type PlayAudioOptions = {
 
 let activeAudio: HTMLAudioElement | undefined
 
+function getVoiceQualityScore(
+    voice: SpeechSynthesisVoice,
+    languageTag: string
+) {
+    const name = voice.name.toLowerCase()
+    const isExactLanguage =
+        voice.lang.toLowerCase() === languageTag.toLowerCase()
+    const isHighQuality =
+        /natural|neural|premium|enhanced|online|siri|sunhi/.test(name)
+    return (isExactLanguage ? 100 : 0) + (isHighQuality ? 50 : 0)
+}
+
 export function stopAllSpeech(): void {
     if (activeAudio) {
         activeAudio.pause()
@@ -43,13 +55,13 @@ export function speakWithWebSpeech(
 
     const voices = window.speechSynthesis.getVoices()
     const baseLanguage = languageTag.split('-')[0].toLowerCase()
-    const matchingVoice =
-        voices.find(
-            (voice) => voice.lang.toLowerCase() === languageTag.toLowerCase()
-        ) ??
-        voices.find((voice) =>
-            voice.lang.toLowerCase().startsWith(baseLanguage)
-        )
+    const matchingVoice = voices
+        .filter((voice) => voice.lang.toLowerCase().startsWith(baseLanguage))
+        .sort(
+            (left, right) =>
+                getVoiceQualityScore(right, languageTag) -
+                getVoiceQualityScore(left, languageTag)
+        )[0]
 
     if (matchingVoice) {
         utterance.voice = matchingVoice
