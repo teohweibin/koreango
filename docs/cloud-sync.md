@@ -29,11 +29,14 @@ NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
 In the Supabase SQL Editor, run
 [`supabase/migrations/20261209_learning_state.sql`](../supabase/migrations/20261209_learning_state.sql),
 then
-[`supabase/migrations/20261209_learning_state_delete_policy.sql`](../supabase/migrations/20261209_learning_state_delete_policy.sql).
+[`supabase/migrations/20261209_learning_state_delete_policy.sql`](../supabase/migrations/20261209_learning_state_delete_policy.sql)
+and
+[`supabase/migrations/20261209_learning_state_grants.sql`](../supabase/migrations/20261209_learning_state_grants.sql).
 They create the `learning_state` table and row-level security policies, so a
 learner can only access rows owned by their own account. The second file adds
 the delete policy needed to remove finished sessions; run it even if you ran
-the first file earlier.
+the first file earlier. The third grants signed-in users access to the table;
+without it sync fails with `permission denied for table learning_state`.
 
 ## Auth provider
 
