@@ -21,6 +21,7 @@ import EssayBossChallengeView from '@/components/challenges/essay-boss-challenge
 import ListeningChallengeView from '@/components/challenges/listening-challenge-view'
 import OptionsChallengeView from '@/components/challenges/options-challenge-view'
 import ParticleClozeChallengeView from '@/components/challenges/particle-cloze-challenge-view'
+import PictureNamingChallengeView from '@/components/challenges/picture-naming-challenge-view'
 import QaInputChallengeView from '@/components/challenges/qa-input-challenge-view'
 import ShortInputChallengeView from '@/components/challenges/short-input-challenge-view'
 import { playFeedbackSound, stopAllSpeech } from '@/lib/audio'
@@ -48,6 +49,7 @@ export type FilterKey =
     | 'qaInput:ask'
     | 'qaInput:answer'
     | 'contextCloze'
+    | 'pictureNaming'
     | 'dialogueOrder'
     | 'essayBoss'
 
@@ -59,8 +61,9 @@ const FILTER_LABELS: Array<{ key: FilterKey; label: string }> = [
     { key: 'qaInput:ask', label: '❓ 4.看答写问' },
     { key: 'qaInput:answer', label: '💬 5.看问写答' },
     { key: 'contextCloze', label: '📝 6.选词填充' },
-    { key: 'dialogueOrder', label: '🗣️ 7.对话排序' },
-    { key: 'essayBoss', label: '👑 8.Boss作文' },
+    { key: 'pictureNaming', label: '🖼️ 7.看图命名' },
+    { key: 'dialogueOrder', label: '🗣️ 8.对话排序' },
+    { key: 'essayBoss', label: '👑 9.Boss作文' },
 ]
 
 function getChallengeFilterKey(challenge: Challenge): FilterKey | undefined {
@@ -72,6 +75,7 @@ function getChallengeFilterKey(challenge: Challenge): FilterKey | undefined {
         challenge.type === 'particleCloze' ||
         challenge.type === 'chips' ||
         challenge.type === 'contextCloze' ||
+        challenge.type === 'pictureNaming' ||
         challenge.type === 'dialogueOrder' ||
         challenge.type === 'essayBoss'
     ) {
@@ -104,6 +108,9 @@ function buildMixedSession(challenges: Challenge[]): Challenge[] {
     )
     const dialogues = challenges.filter((item) => item.type === 'dialogueOrder')
     const essayBoss = challenges.filter((item) => item.type === 'essayBoss')
+    const pictureNaming = challenges.filter(
+        (item) => item.type === 'pictureNaming'
+    )
 
     const combined = [
         ...cardsAndOptions,
@@ -113,6 +120,7 @@ function buildMixedSession(challenges: Challenge[]): Challenge[] {
         ...contextCloze,
         ...qaAsk,
         ...qaAnswer,
+        ...pictureNaming,
         ...dialogues,
         ...essayBoss,
     ]
@@ -357,6 +365,17 @@ export default function ChallengeRunner({
                     <DialogueOrderChallengeView
                         challenge={challenge}
                         languageCode={languageCode}
+                        onResult={handleResult}
+                        onContinue={handleContinue}
+                        onSkip={handleSkip}
+                    />
+                )
+            }
+            case 'pictureNaming': {
+                return (
+                    <PictureNamingChallengeView
+                        challenge={challenge}
+                        specialCharacters={specialCharacters}
                         onResult={handleResult}
                         onContinue={handleContinue}
                         onSkip={handleSkip}

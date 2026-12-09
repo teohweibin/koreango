@@ -123,7 +123,7 @@ export default function DialogueOrderChallengeView({
         <div className="space-y-5">
             <div className="space-y-1 text-center">
                 <span className="inline-block rounded-full bg-orange-100 px-3 py-0.5 text-xs font-semibold text-orange-800">
-                    题型 7 · 对话排序 Dialogue Ordering
+                    题型 8 · 对话排序 Dialogue Ordering
                 </span>
                 <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
                     {challenge.prompt}

@@ -2,6 +2,7 @@ import path from 'node:path'
 import fs from 'node:fs'
 import { notFound } from 'next/navigation'
 import courseConfig from '@/courses/config.json'
+import { koreanSupplementalChallenges } from '@/data/korean-supplemental-challenges'
 import type {
     Challenge,
     CourseMetadata,
@@ -182,17 +183,20 @@ export async function getSkillDetail(
     const rawPayload = await fs.promises.readFile(challengePath, 'utf8')
     const parsedPayload = JSON.parse(rawPayload) as SkillChallengesPayload
 
-    const enrichedChallenges: Challenge[] = parsedPayload.challenges.map(
-        (challenge) => {
-            if (challenge.type === 'listeningExercise') {
-                return {
-                    ...challenge,
-                    hasLocalAudio: localAudioExists(challenge.audio),
-                }
+    const enrichedChallenges: Challenge[] = [
+        ...parsedPayload.challenges,
+        ...(courseId === 'korean-from-english'
+            ? (koreanSupplementalChallenges[skillSlug] ?? [])
+            : []),
+    ].map((challenge) => {
+        if (challenge.type === 'listeningExercise') {
+            return {
+                ...challenge,
+                hasLocalAudio: localAudioExists(challenge.audio),
             }
-            return challenge
         }
-    )
+        return challenge
+    })
 
     let introductionMarkdown: string | undefined
     if (foundSkill.introduction) {

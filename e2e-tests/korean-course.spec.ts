@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test'
 
 test.describe('SNU Korean 1A (Chapter 4 & 5)', () => {
-    test('course page, all 8 exam types, speechSynthesis ko-KR, and mobile Boss essay work with zero console errors', async ({
+    test('course page, all 9 exam types, speechSynthesis ko-KR, and mobile Boss essay work with zero console errors', async ({
         page,
     }) => {
         const consoleErrors: string[] = []
@@ -153,19 +153,30 @@ test.describe('SNU Korean 1A (Chapter 4 & 5)', () => {
         await page.getByRole('button', { name: 'Check Answer' }).click()
         await expect(page.getByText('정답입니다! Correct!')).toBeVisible()
 
-        // 9. Test Type 7: Dialogue Ordering
+        // 9. Test Type 7: Picture Naming
+        await page.goto(
+            '/en/courses/ko/skills/5-2-tastes-boss-essay?type=pictureNaming'
+        )
+        await expect(
+            page.getByText('题型 7 · 看图写物品名称 Picture Naming')
+        ).toBeVisible()
+        await page.getByLabel('Korean answer').fill('불고기')
+        await page.getByRole('button', { name: 'Check Answer' }).click()
+        await expect(page.getByText('정답입니다! Correct!')).toBeVisible()
+
+        // 10. Test Type 8: Dialogue Ordering
         await page.goto(
             '/en/courses/ko/skills/5-1-numbers-ordering?type=dialogueOrder'
         )
         await expect(
-            page.getByText('题型 7 · 对话排序 Dialogue Ordering')
+            page.getByText('题型 8 · 对话排序 Dialogue Ordering')
         ).toBeVisible()
         await page.getByRole('button', { name: 'Verify Order' }).click()
         await expect(
             page.getByRole('button', { name: 'Continue' })
         ).toBeVisible()
 
-        // 10. Test Type 8: Boss Essay on Mobile Viewport (390x844)
+        // 11. Test Type 9: Boss Essay on Mobile Viewport (390x844)
         await page.setViewportSize({ width: 390, height: 844 })
         await page.goto(
             '/en/courses/ko/skills/5-2-tastes-boss-essay?type=essayBoss'

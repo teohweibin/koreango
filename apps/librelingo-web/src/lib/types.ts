@@ -98,6 +98,18 @@ export type ContextClozeChallenge = {
     group?: string
 }
 
+export type PictureNamingChallenge = {
+    id: string
+    type: 'pictureNaming'
+    emoji: string
+    objectLabel: string
+    prompt: string
+    hint?: string
+    acceptedAnswers: string[]
+    priority?: number
+    group?: string
+}
+
 export type DialogueLine = {
     id: string
     speaker: string
@@ -146,6 +158,7 @@ export type Challenge =
     | ParticleClozeChallenge
     | QaInputChallenge
     | ContextClozeChallenge
+    | PictureNamingChallenge
     | DialogueOrderChallenge
     | EssayBossChallenge
 

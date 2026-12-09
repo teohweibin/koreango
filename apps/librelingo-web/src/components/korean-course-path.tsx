@@ -31,6 +31,7 @@ const EXAM_SHORTCUTS = [
     ['重组', '🔤', '4-2-places-connectors?type=chips'],
     ['问答', '💬', '5-1-numbers-ordering?type=qaInput:answer'],
     ['填空', '📝', '5-1-numbers-ordering?type=contextCloze'],
+    ['看图', '🖼️', '5-2-tastes-boss-essay?type=pictureNaming'],
     ['对话', '🗣️', '5-1-numbers-ordering?type=dialogueOrder'],
 ] as const
 
@@ -81,7 +82,7 @@ export default function KoreanCoursePath({
         ? 'Korean quest · Chapter 4 & 5'
         : `${languageName} quest · Course path`
     const questDescription = isKorean
-        ? '日常生活到餐厅点餐，完成关卡，练习 8 大题型，解锁最终 Boss 作文。'
+        ? '日常生活到餐厅点餐，完成关卡，练习 9 大题型，解锁最终 Boss 作文。'
         : '完成关卡、积累进度，并在复习区巩固已学内容。'
 
     return (
@@ -156,8 +157,10 @@ export default function KoreanCoursePath({
                 />
                 <StatCard
                     icon={<Trophy className="h-5 w-5 text-[#ff9600]" />}
-                    value={isKorean ? '8' : String(modules.length)}
-                    label={isKorean ? 'Exam modes included' : 'Learning units'}
+                    value={isKorean ? '9' : String(modules.length)}
+                    label={
+                        isKorean ? 'Practice modes included' : 'Learning units'
+                    }
                 />
                 <StatCard
                     icon={<BookOpen className="h-5 w-5 text-[#1cb0f6]" />}
@@ -304,7 +307,7 @@ export default function KoreanCoursePath({
                                 Quick practice
                             </p>
                             <h2 className="font-black text-slate-800">
-                                8 大题型专项练习
+                                9 大题型专项练习
                             </h2>
                         </div>
                     </div>

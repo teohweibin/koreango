@@ -10,7 +10,11 @@ import {
     CardTitle,
 } from '@/components/ui/card'
 import KoreanCoursePath from '@/components/korean-course-path'
-import { getCourseDetail, getCourseId, listAvailableCourses } from '@/data/course'
+import {
+    getCourseDetail,
+    getCourseId,
+    listAvailableCourses,
+} from '@/data/course'
 
 export async function generateStaticParams() {
     const courses = await listAvailableCourses()
@@ -66,13 +70,19 @@ const KOREAN_EXAM_SHORTCUTS = [
         badge: '📝 填空',
     },
     {
-        title: '7. 对话排序 Dialogue Order',
+        title: '7. 看图写物品 Picture Naming',
+        description: '看图并用韩语写出课本中的物品、地点或食物名称',
+        hrefSuffix: '5-2-tastes-boss-essay?type=pictureNaming',
+        badge: '🖼️ 看图',
+    },
+    {
+        title: '8. 对话排序 Dialogue Order',
         description: '4 句日常与餐厅点餐对话按逻辑排序 + 连播',
         hrefSuffix: '5-1-numbers-ordering?type=dialogueOrder',
         badge: '🗣️ 排序',
     },
     {
-        title: '8. 短篇作文 Boss 关',
+        title: '9. 短篇作文 Boss 关',
         description: '《나의 일상과 좋아하는 식당》100–150 字 + 范文',
         hrefSuffix: '5-2-tastes-boss-essay?type=essayBoss',
         badge: '👑 Boss',
@@ -119,7 +129,7 @@ export default async function CourseHomePage({ params }: Props) {
                         </h1>
                         <p className="text-sm text-slate-600">
                             {detail.languageCode === 'ko'
-                                ? '包含第 4 课《日常生活》与第 5 课《餐厅点餐》，内置零配置 Web Speech 韩语语音朗读与 8 大考试题型。'
+                                ? '包含第 4 课《日常生活》与第 5 课《餐厅点餐》，内置零配置 Web Speech 韩语语音朗读与 9 大考试题型。'
                                 : 'Interactive modules and skill exercises.'}
                         </p>
                     </div>
@@ -143,7 +153,7 @@ export default async function CourseHomePage({ params }: Props) {
                 <section className="space-y-3">
                     <div className="flex items-center justify-between">
                         <h2 className="text-lg font-bold text-slate-900">
-                            8 大考试题型专项直达 (Quick Exam Practice)
+                            9 大考试题型专项直达 (Quick Exam Practice)
                         </h2>
                         <span className="text-xs text-slate-500">
                             也可按下方章节关卡混合闯关

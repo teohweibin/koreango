@@ -120,7 +120,7 @@ export default function EssayBossChallengeView({
             <div className="rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 p-4 text-white shadow-sm">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-100">
                     <Crown className="h-4 w-4" />
-                    <span>题型 8 · Boss 关 · 短篇作文挑战</span>
+                    <span>题型 9 · Boss 关 · 短篇作文挑战</span>
                 </div>
                 <h2 className="mt-1 text-xl font-extrabold sm:text-2xl">
                     《{challenge.title}》
