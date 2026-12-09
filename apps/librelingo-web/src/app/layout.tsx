@@ -17,7 +17,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     return (
         <html lang="en" suppressHydrationWarning>
             <head />
-            <body className="min-h-screen bg-slate-50 font-sans text-slate-900 antialiased dark:bg-[#1b2520] dark:text-[#edf2e8]">
+            <body className="min-h-screen bg-[#fdf6e3] font-sans text-[#073642] antialiased dark:bg-[#002b36] dark:text-[#93a1a1]">
                 <CloudSyncProvider>
                     <div className="container px-0 sm:px-4">{children}</div>
                     <CloudSyncControl />

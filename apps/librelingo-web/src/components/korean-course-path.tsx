@@ -104,7 +104,7 @@ export default function KoreanCoursePath({
                 </div>
             </header>
 
-            <section className="relative overflow-hidden rounded-[28px] border-2 border-emerald-200 bg-[#dbf8c5] px-5 py-7 sm:px-9 sm:py-9 dark:border-emerald-800 dark:bg-emerald-950">
+            <section className="relative overflow-hidden rounded-[28px] border-2 border-[#9acfc8] bg-[#eee8d5] px-5 py-7 sm:px-9 sm:py-9 dark:border-[#2aa198] dark:bg-[#073642]">
                 <div className="absolute -right-4 -top-8 text-8xl opacity-20 sm:text-9xl">
                     🐯
                 </div>
@@ -127,7 +127,7 @@ export default function KoreanCoursePath({
                         </div>
                         <div className="h-4 overflow-hidden rounded-full border-2 border-emerald-200 bg-white dark:bg-slate-800">
                             <div
-                                className="h-full rounded-full bg-[#58cc02] transition-all duration-300"
+                                className="h-full rounded-full bg-[#2aa198] transition-all duration-300"
                                 style={{ width: `${progress}%` }}
                             />
                         </div>
@@ -135,7 +135,7 @@ export default function KoreanCoursePath({
                     {nextSkill ? (
                         <Link
                             href={`${courseHref}/skills/${nextSkill.practiceHref}`}
-                            className="mt-6 inline-flex items-center gap-2 rounded-2xl border-b-4 border-[#58a700] bg-[#58cc02] px-5 py-3 text-sm font-black text-white transition hover:bg-[#89e219] active:translate-y-1 active:border-b-0"
+                            className="mt-6 inline-flex items-center gap-2 rounded-2xl border-b-4 border-[#167d78] bg-[#2aa198] px-5 py-3 text-sm font-black text-white transition hover:bg-[#3bb7ad] active:translate-y-1 active:border-b-0"
                         >
                             <Play className="h-4 w-4 fill-current" />
                             {completedCount === skills.length
@@ -262,7 +262,7 @@ export default function KoreanCoursePath({
                                         >
                                             <Link
                                                 href={`${courseHref}/skills/${skill.practiceHref}`}
-                                                className="group flex w-full max-w-[22rem] items-center gap-3 rounded-2xl border-2 border-slate-200 border-b-4 bg-white p-3 transition hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-[0_3px_0_#b7e882]"
+                                                className="group flex w-full max-w-[22rem] items-center gap-3 rounded-2xl border-2 border-slate-200 border-b-4 bg-white p-3 transition hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-[0_3px_0_#b8d8d3]"
                                             >
                                                 <span
                                                     className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-b-[6px] text-lg ${nodeState.className}`}

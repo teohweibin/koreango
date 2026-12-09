@@ -55,7 +55,7 @@ export default function CloudSyncControl() {
                 <button
                     type="button"
                     onClick={() => setIsOpen(true)}
-                    className="flex items-center gap-2 rounded-full border-2 border-emerald-200 bg-white px-3 py-2 text-xs font-extrabold text-emerald-800 shadow-sm dark:border-[#52725a] dark:bg-[#29352e] dark:text-[#d9ecd0]"
+                    className="flex items-center gap-2 rounded-full border-2 border-emerald-200 bg-white px-3 py-2 text-xs font-extrabold text-emerald-800 shadow-sm dark:border-[#2aa198] dark:bg-[#073642] dark:text-[#2aa198]"
                     aria-label="Open cloud sync account menu"
                 >
                     <Cloud className="h-4 w-4" />
@@ -65,7 +65,7 @@ export default function CloudSyncControl() {
                 <button
                     type="button"
                     onClick={() => setIsOpen(true)}
-                    className="flex items-center gap-2 rounded-full border-2 border-emerald-200 bg-white px-3 py-2 text-xs font-extrabold text-emerald-800 shadow-sm dark:border-[#52725a] dark:bg-[#29352e] dark:text-[#d9ecd0]"
+                    className="flex items-center gap-2 rounded-full border-2 border-emerald-200 bg-white px-3 py-2 text-xs font-extrabold text-emerald-800 shadow-sm dark:border-[#2aa198] dark:bg-[#073642] dark:text-[#2aa198]"
                 >
                     <LogIn className="h-4 w-4" />
                     Save progress
@@ -73,11 +73,11 @@ export default function CloudSyncControl() {
             )}
 
             {isOpen ? (
-                <div className="absolute right-0 mt-2 w-[min(22rem,calc(100vw-2rem))] rounded-2xl border-2 border-emerald-200 bg-white p-4 shadow-xl dark:border-[#52725a] dark:bg-[#29352e]">
+                <div className="absolute right-0 mt-2 w-[min(22rem,calc(100vw-2rem))] rounded-2xl border-2 border-emerald-200 bg-white p-4 shadow-xl dark:border-[#2aa198] dark:bg-[#073642]">
                     <button
                         type="button"
                         onClick={close}
-                        className="absolute right-3 top-3 rounded-full p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-[#1f2d24]"
+                        className="absolute right-3 top-3 rounded-full p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-[#002b36]"
                         aria-label="Close account menu"
                     >
                         <X className="h-4 w-4" />
@@ -139,7 +139,7 @@ export default function CloudSyncControl() {
                                     setEmail(event.target.value)
                                 }
                                 placeholder="Email"
-                                className="w-full rounded-xl border px-3 py-2 text-sm dark:bg-[#1f2d24]"
+                                className="w-full rounded-xl border px-3 py-2 text-sm dark:bg-[#002b36]"
                             />
                             <input
                                 required
@@ -150,7 +150,7 @@ export default function CloudSyncControl() {
                                     setPassword(event.target.value)
                                 }
                                 placeholder="Password (6+ characters)"
-                                className="w-full rounded-xl border px-3 py-2 text-sm dark:bg-[#1f2d24]"
+                                className="w-full rounded-xl border px-3 py-2 text-sm dark:bg-[#002b36]"
                             />
                             {message ? (
                                 <p className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">
