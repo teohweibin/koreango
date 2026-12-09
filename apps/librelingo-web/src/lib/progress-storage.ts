@@ -22,6 +22,10 @@ export function isLearningStorageKey(key: string) {
     )
 }
 
+export function isProgressStorageKey(key: string) {
+    return key.startsWith(PROGRESS_PREFIX)
+}
+
 export function isSessionStorageKey(key: string) {
     return key.startsWith(SESSION_PREFIX)
 }
@@ -74,14 +78,19 @@ export function mergeLearningValue(
     localValue: string,
     remoteValue: string
 ) {
-    if (!key.startsWith(PROGRESS_PREFIX)) return remoteValue
+    if (!isProgressStorageKey(key)) return remoteValue
     try {
-        const local = parseCounts(localValue)
-        const merged = parseCounts(remoteValue)
-        for (const [skill, count] of Object.entries(local)) {
-            merged[skill] = Math.max(merged[skill] ?? 0, count)
+        const remote = parseCounts(remoteValue)
+        const merged = parseCounts(localValue)
+        let changed = false
+        for (const [skill, count] of Object.entries(remote)) {
+            if (count > (merged[skill] ?? 0)) {
+                merged[skill] = count
+                changed = true
+            }
         }
-        return JSON.stringify(merged)
+        // Keep the exact local text when the cloud adds nothing new.
+        return changed ? JSON.stringify(merged) : localValue
     } catch {
         return remoteValue
     }

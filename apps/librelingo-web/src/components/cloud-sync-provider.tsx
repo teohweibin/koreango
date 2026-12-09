@@ -12,6 +12,7 @@ import {
 import {
     clearLocalLearningState,
     getLocalLearningKeys,
+    isProgressStorageKey,
     isSessionStorageKey,
     LEARNING_STORAGE_EVENT,
     mergeLearningValue,
@@ -96,6 +97,42 @@ export default function CloudSyncProvider({
                 console.error('Unable to remove learning progress', error)
                 setSyncError(error.message)
                 return
+            }
+        }
+
+        // Course progress from another device may have reached the cloud
+        // since this browser last pulled. Merge it in before writing, so an
+        // upload can never replace completed lessons with an older record.
+        const progressKeys = getLocalLearningKeys().filter((key) =>
+            isProgressStorageKey(key)
+        )
+        if (progressKeys.length > 0) {
+            const { data: remoteProgress, error: readError } = await supabase
+                .from('learning_state')
+                .select('storage_key, value')
+                .eq('user_id', activeUser.id)
+                .in('storage_key', progressKeys)
+            if (readError) {
+                console.error('Unable to read learning progress', readError)
+                setSyncError(readError.message)
+                return
+            }
+            let hasMergedRemoteProgress = false
+            for (const item of remoteProgress ?? []) {
+                const localValue = window.localStorage.getItem(item.storage_key)
+                if (localValue === null) continue
+                const merged = mergeLearningValue(
+                    item.storage_key,
+                    localValue,
+                    item.value
+                )
+                if (merged !== localValue) {
+                    window.localStorage.setItem(item.storage_key, merged)
+                    hasMergedRemoteProgress = true
+                }
+            }
+            if (hasMergedRemoteProgress) {
+                setRevision((previous) => previous + 1)
             }
         }
 
